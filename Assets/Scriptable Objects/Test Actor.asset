@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75f23018cb65966479301a8057a53d30, type: 3}
   m_Name: Test Actor
   m_EditorClassIdentifier: Assembly-CSharp::ActorSO
-  actorName: Test Actor
+  actorName: Vampire
   actorNameColour: {r: 0.5283019, g: 0, b: 0, a: 1}
   dialogueSprites:
-  - {fileID: 21300000, guid: f39b2a5226251c74493a15c7a08d3ac6, type: 3}
-  - {fileID: 21300000, guid: db92030312d47084cbddcb02f6591751, type: 3}
-  - {fileID: 21300000, guid: 47167c410b6972f41a67b7655737da12, type: 3}
+  - {fileID: 21300000, guid: 7af2e3f77315a9844a6eff59b29c847d, type: 3}
+  - {fileID: 21300000, guid: 7af2e3f77315a9844a6eff59b29c847d, type: 3}
+  - {fileID: 21300000, guid: 7af2e3f77315a9844a6eff59b29c847d, type: 3}
   dialogueNoises: {fileID: 8300000, guid: beb92b0f93c94fc469d3d8fc7f23e494, type: 3}

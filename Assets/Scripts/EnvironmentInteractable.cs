@@ -8,6 +8,8 @@ public class EnvironmentInteractable
         IPointerEnterHandler,
         IPointerExitHandler
 {
+    private PlayerInteractor playerInteractor;
+
     [SerializeField]
     private GameObject hoverOverVisual;
 
@@ -18,18 +20,39 @@ public class EnvironmentInteractable
         hoverOverVisual.SetActive(false);
     }
 
+    void Start()
+    {
+        playerInteractor = PlayerInteractor.Instance;
+    }
+
     public void OnPointerClick(PointerEventData eventData)
     {
+        if (playerInteractor.GetIsInteractorBusy())
+        {
+            return;
+        }
+
         OnEnvironmentInteracted?.Invoke();
+        hoverOverVisual.SetActive(false);
     }
 
     public void OnPointerEnter(PointerEventData eventData)
     {
+        if (playerInteractor.GetIsInteractorBusy())
+        {
+            return;
+        }
+
         hoverOverVisual.SetActive(true);
     }
 
     public void OnPointerExit(PointerEventData eventData)
     {
+        if (playerInteractor.GetIsInteractorBusy())
+        {
+            return;
+        }
+
         hoverOverVisual.SetActive(false);
     }
 }

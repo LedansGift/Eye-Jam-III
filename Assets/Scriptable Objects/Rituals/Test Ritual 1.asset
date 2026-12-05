@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48bed283fdc366d48b25cff2e5b4af3b, type: 3}
+  m_Name: Test Ritual 1
+  m_EditorClassIdentifier: Assembly-CSharp::RitualSO
+  ritualName: Another ritual
+  ritualDescription: Description ababababa Description ababababa Description ababababa
+    Description ababababa Description ababababa v Description ababababa v v Description
+    ababababavDescription ababababaDescription ababababa
+  bloodCost: 60
+  powerAdjust: -73
+  powerMultiplierMaxFailure: 0
+  presenceAdjust: -32
+  threatAdjust: -32
+  presenceThreatMultiplierMaxFailure: 1
+  ritualType: 0
+  apocalypticRitual: 0

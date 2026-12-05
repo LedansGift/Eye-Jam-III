@@ -9,6 +9,8 @@ public class InputManager : MonoBehaviour, Controls.IPlayerActions
     public static InputManager Instance { get; private set; }
     private Controls controls;
 
+    public Vector2 MousePosition { get; private set; }
+
     public event Action OnAdvanceAction;
 
     public event Action OnPauseAction;
@@ -40,6 +42,17 @@ public class InputManager : MonoBehaviour, Controls.IPlayerActions
     private void OnDisable()
     {
         PauseManager.OnPauseGame -= ToggleDisableInputs;
+    }
+
+    public void OnMousePosition(InputAction.CallbackContext context)
+    {
+        if (disableInputs)
+        {
+            MousePosition = Vector2.zero;
+            return;
+        }
+
+        MousePosition = context.ReadValue<Vector2>();
     }
 
     public void OnAdvance(InputAction.CallbackContext context)

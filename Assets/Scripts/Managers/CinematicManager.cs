@@ -6,6 +6,7 @@ public class CinematicManager : MonoBehaviour
 {
     private ConversationNode currentCinematicNode;
     private Queue<ConversationNode> cinematicNodes;
+
     private Action OnCinematicFinished;
 
     [SerializeField]
@@ -21,7 +22,7 @@ public class CinematicManager : MonoBehaviour
         if (Instance != null)
         {
             // Debug.LogError(
-            //     "There's more than one CinematicManager! " + transform + " - " + Instance
+            //     "There's more than one CinematicManager! " + transform + " - " + Inastance
             // );
             Destroy(gameObject);
             return;

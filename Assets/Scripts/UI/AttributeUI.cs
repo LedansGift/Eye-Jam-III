@@ -1,0 +1,36 @@
+using UnityEngine;
+using UnityEngine.UI;
+
+public class AttributeUI : MonoBehaviour
+{
+    [SerializeField]
+    private Slider powerSlider;
+
+    [SerializeField]
+    private Slider presenceSlider;
+
+    [SerializeField]
+    private Slider threatSlider;
+
+    void Start()
+    {
+        powerSlider.value = 0f;
+        presenceSlider.value = 0f;
+        threatSlider.value = 0f;
+    }
+
+    private void UpdatePowerSlider(object sender, float sliderPosition)
+    {
+        powerSlider.value = sliderPosition;
+    }
+
+    private void UpdatePresenceSlider(object sender, float sliderPosition)
+    {
+        presenceSlider.value = sliderPosition;
+    }
+
+    private void UpdateThreatSlider(object sender, float sliderPosition)
+    {
+        threatSlider.value = sliderPosition;
+    }
+}
