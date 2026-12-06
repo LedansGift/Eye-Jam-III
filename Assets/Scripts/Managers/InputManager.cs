@@ -12,6 +12,7 @@ public class InputManager : MonoBehaviour, Controls.IPlayerActions
     public Vector2 MousePosition { get; private set; }
 
     public event Action OnAdvanceAction;
+    public event Action OnMouseReleaseAction;
 
     public event Action OnPauseAction;
     public event Action OnSkipStartAction;
@@ -65,6 +66,10 @@ public class InputManager : MonoBehaviour, Controls.IPlayerActions
         if (context.performed)
         {
             OnAdvanceAction?.Invoke();
+        }
+        else if (context.canceled)
+        {
+            OnMouseReleaseAction?.Invoke();
         }
     }
 

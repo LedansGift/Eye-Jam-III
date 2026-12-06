@@ -48,6 +48,20 @@ public class BloodRitualManager : MonoBehaviour
 
         // Use properties of active ritual to remove blood, adjust attribute stats, apocalypse info etc
 
+        BloodManager.Instance.SpendBlood(activeRitual.bloodCost);
+        AttributeManager.Instance.UpdatePowerValue(
+            Mathf.RoundToInt(activeRitual.powerAdjust * ritualEffectiveness)
+        );
+
+        AttributeManager.Instance.UpdatePresenceValue(
+            Mathf.RoundToInt(activeRitual.presenceAdjust * ritualEffectiveness)
+        );
+        AttributeManager.Instance.UpdateThreatValue(
+            Mathf.RoundToInt(activeRitual.threatAdjust * ritualEffectiveness)
+        );
+
+        OnToggleRitualUI?.Invoke(this, true);
+
         //Back to Ritual menu
     }
 

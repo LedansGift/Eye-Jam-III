@@ -17,6 +17,17 @@ public class AttributeUI : MonoBehaviour
         powerSlider.value = 0f;
         presenceSlider.value = 0f;
         threatSlider.value = 0f;
+
+        AttributeManager.OnNewPowerValue += UpdatePowerSlider;
+        AttributeManager.OnNewPresenceValue += UpdatePresenceSlider;
+        AttributeManager.OnNewThreatValue += UpdateThreatSlider;
+    }
+
+    void OnDisable()
+    {
+        AttributeManager.OnNewPowerValue -= UpdatePowerSlider;
+        AttributeManager.OnNewPresenceValue -= UpdatePresenceSlider;
+        AttributeManager.OnNewThreatValue -= UpdateThreatSlider;
     }
 
     private void UpdatePowerSlider(object sender, float sliderPosition)

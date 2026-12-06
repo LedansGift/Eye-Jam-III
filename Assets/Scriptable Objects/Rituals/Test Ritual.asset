@@ -15,10 +15,10 @@ MonoBehaviour:
   ritualName: Test Ritual
   ritualDescription: Description ababababa
   bloodCost: 10
-  powerAdjust: 21
+  powerAdjust: 50
   powerMultiplierMaxFailure: 0
-  presenceAdjust: 17
-  threatAdjust: -16
+  presenceAdjust: 20
+  threatAdjust: 30
   presenceThreatMultiplierMaxFailure: 1
   ritualType: 0
   apocalypticRitual: 0

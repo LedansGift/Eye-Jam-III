@@ -1,0 +1,123 @@
+using System.Collections;
+using UnityEngine;
+
+public class RitualMinigameAbundance : RitualMinigame
+{
+    private bool rotationStarted = false;
+    private int correctHitCounter = 0;
+    private int maxCorrectHits = 15;
+
+    private float introTime = 4f;
+
+    private float rotateSpeed = 150f;
+    private float minigameTimer = 0f;
+
+    private float minigameDuration = 10f;
+    private float angleErrorMargin = 15f;
+
+    private float cardinalAngleSpacing = 90f;
+
+    [SerializeField]
+    private Transform rotatingElement;
+
+    [SerializeField]
+    private AnimationCurve rotateSpeedCurve;
+
+    void Update()
+    {
+        if (rotationStarted)
+        {
+            RotateOrb();
+        }
+    }
+
+    private void RotateOrb()
+    {
+        rotatingElement.eulerAngles -= new Vector3(
+            0f,
+            0f,
+            rotateSpeed
+                * rotateSpeedCurve.Evaluate(minigameTimer / minigameDuration)
+                * Time.deltaTime
+        );
+
+        minigameTimer += Time.deltaTime;
+
+        if (minigameTimer > minigameDuration)
+        {
+            StartCoroutine(FinishRotation());
+        }
+    }
+
+    public override void StartMinigame()
+    {
+        base.StartMinigame();
+
+        rotationStarted = false;
+
+        correctHitCounter = 0;
+        minigameTimer = 0f;
+
+        rotatingElement.eulerAngles = new Vector3();
+
+        StartCoroutine(MinigameIntroPlay());
+    }
+
+    protected override void ProcessInput()
+    {
+        base.ProcessInput();
+
+        if (!isMinigameActive || !rotationStarted)
+        {
+            return;
+        }
+
+        float evaluatedRotation = AdditionalMath.Modulus(
+            rotatingElement.eulerAngles.z,
+            cardinalAngleSpacing
+        );
+
+        if (
+            (evaluatedRotation < angleErrorMargin)
+            || (evaluatedRotation > (cardinalAngleSpacing - angleErrorMargin))
+        )
+        {
+            SucceedTiming();
+        }
+        else
+        {
+            FailTiming();
+        }
+    }
+
+    private void SucceedTiming()
+    {
+        correctHitCounter = Mathf.Min(correctHitCounter + 1, maxCorrectHits);
+        Debug.Log("Hits: " + correctHitCounter);
+        //Vfx for success
+    }
+
+    private void FailTiming()
+    {
+        correctHitCounter = Mathf.Max(correctHitCounter - 2, 0);
+        //Vfx for fail
+    }
+
+    private IEnumerator FinishRotation()
+    {
+        rotationStarted = false;
+
+        ritualEffectiveness = Mathf.Clamp01(correctHitCounter / maxCorrectHits);
+
+        yield return new WaitForSeconds(2f);
+
+        FinishMinigame();
+    }
+
+    private IEnumerator MinigameIntroPlay()
+    {
+        yield return new WaitForSeconds(introTime);
+
+        rotationStarted = true;
+    }
+}

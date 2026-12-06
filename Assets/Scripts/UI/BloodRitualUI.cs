@@ -1,13 +1,20 @@
-using System;
-using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class BloodRitualUI : MonoBehaviour
 {
-    private int activeRitualIndex = 0;
+    private int activeRitualPageIndex = 0;
+    private float wheelSpinTime = 0.25f;
+    private Vector3 targetRotation;
+    private Vector3 wheelVelocity;
+
     private BloodRitualManager bloodRitualManager;
-    private RitualSO activeRitual;
+
+    //private RitualPageUI activePage;
+
+    [SerializeField]
+    private float angleBetweenPages = 20f;
 
     [SerializeField]
     private CanvasGroupFader ritualFader;
@@ -16,21 +23,32 @@ public class BloodRitualUI : MonoBehaviour
     private TextMeshProUGUI pageCounter;
 
     [SerializeField]
-    private ActiveRitualPageUI activePageUI;
+    private Button startRitualButton;
 
     [SerializeField]
-    private RitualSO[] ritualPages;
+    private RitualPageUI[] pageUIs;
 
-    private List<bool> ritualCompletedCheck = new List<bool>();
+    [SerializeField]
+    private Transform pageUIHolder;
+
+    [SerializeField]
+    private RitualSO[] rituals;
 
     private void Start()
     {
         ritualFader.SetCanvasGroupAlpha(0f);
         ritualFader.ToggleBlockRaycasts(false);
 
-        foreach (RitualSO ritual in ritualPages)
+        foreach (RitualPageUI pageUI in pageUIs)
         {
-            ritualCompletedCheck.Add(false);
+            pageUI.gameObject.SetActive(false);
+        }
+
+        for (int i = 0; i < rituals.Length; i++)
+        {
+            pageUIs[i].gameObject.SetActive(true);
+            pageUIs[i].SetupRitualPage(rituals[i]);
+            pageUIs[i].transform.eulerAngles = new Vector3(0f, 0f, -angleBetweenPages * i);
         }
     }
 
@@ -44,6 +62,21 @@ public class BloodRitualUI : MonoBehaviour
         BloodRitualManager.OnToggleRitualUI -= ToggleRitualUI;
     }
 
+    private void Update()
+    {
+        RotateRitualWheel();
+    }
+
+    private void RotateRitualWheel()
+    {
+        pageUIHolder.eulerAngles = Vector3.SmoothDamp(
+            pageUIHolder.eulerAngles,
+            targetRotation,
+            ref wheelVelocity,
+            wheelSpinTime
+        );
+    }
+
     private void ToggleRitualUI(object sender, bool toggle)
     {
         if (!bloodRitualManager)
@@ -54,43 +87,57 @@ public class BloodRitualUI : MonoBehaviour
         ritualFader.ToggleFade(toggle);
         ritualFader.ToggleBlockRaycasts(toggle);
 
-        UpdateDisplayedRitual(ritualPages[activeRitualIndex]);
+        if (toggle)
+        {
+            UpdateRitualPages();
+        }
+
+        UpdateStartRitualButton();
     }
 
-    private void UpdateDisplayedRitual(RitualSO ritual)
+    private void UpdateStartRitualButton()
     {
-        activeRitual = ritual;
+        startRitualButton.interactable = pageUIs[activeRitualPageIndex].GetRitualAvailability();
+    }
 
-        activePageUI.SetupRitualPage(
-            activeRitual,
-            BloodManager.Instance.HasBloodAmount(ritual.bloodCost),
-            ritualCompletedCheck[activeRitualIndex]
-        );
-
-        UpdatePageCounter();
-
-        //Test if enough blood
-        //Check if available
-        //Set all fields to match Ritual SO details
+    private void UpdateRitualPages()
+    {
+        foreach (RitualPageUI pageUI in pageUIs)
+        {
+            pageUI.UpdateRitualPage();
+        }
     }
 
     private void UpdatePageCounter()
     {
-        pageCounter.text = (activeRitualIndex + 1).ToString() + " / " + ritualPages.Length;
+        pageCounter.text = (activeRitualPageIndex + 1).ToString() + " / " + rituals.Length;
+    }
+
+    private void SetNewTargetRotation()
+    {
+        targetRotation = new Vector3(0f, 0f, angleBetweenPages * activeRitualPageIndex);
     }
 
     public void SelectNextRitual()
     {
-        int newRitualIndex = (int)AdditionalMath.Modulus(activeRitualIndex + 1, ritualPages.Length);
-        activeRitualIndex = newRitualIndex;
-        UpdateDisplayedRitual(ritualPages[newRitualIndex]);
+        int newRitualIndex = (int)AdditionalMath.Modulus(activeRitualPageIndex + 1, rituals.Length);
+        activeRitualPageIndex = newRitualIndex;
+        SetNewTargetRotation();
+
+        UpdateStartRitualButton();
+
+        UpdatePageCounter();
     }
 
     public void SelectPreviousRitual()
     {
-        int newRitualIndex = (int)AdditionalMath.Modulus(activeRitualIndex - 1, ritualPages.Length);
-        activeRitualIndex = newRitualIndex;
-        UpdateDisplayedRitual(ritualPages[newRitualIndex]);
+        int newRitualIndex = (int)AdditionalMath.Modulus(activeRitualPageIndex - 1, rituals.Length);
+        activeRitualPageIndex = newRitualIndex;
+        SetNewTargetRotation();
+
+        UpdateStartRitualButton();
+
+        UpdatePageCounter();
     }
 
     public void CommenceChosenRitual()
@@ -100,9 +147,9 @@ public class BloodRitualUI : MonoBehaviour
             Debug.Log("No Ritual Manager");
         }
 
-        ritualCompletedCheck[activeRitualIndex] = true;
+        pageUIs[activeRitualPageIndex].SetRitualAccomplished();
 
-        bloodRitualManager.InitiateRitual(activeRitual);
+        bloodRitualManager.InitiateRitual(rituals[activeRitualPageIndex]);
     }
 
     public void CancelRitual()

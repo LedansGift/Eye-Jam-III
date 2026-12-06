@@ -22,5 +22,5 @@ MonoBehaviour:
   presenceAdjust: -32
   threatAdjust: -32
   presenceThreatMultiplierMaxFailure: 1
-  ritualType: 0
+  ritualType: 1
   apocalypticRitual: 0
