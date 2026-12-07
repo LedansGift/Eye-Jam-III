@@ -15,7 +15,7 @@ public class RitualMinigamePrecision : RitualMinigame
 
     private float minigameTimer = 0f;
 
-    private float minigameDuration = 999f;
+    private float minigameDuration = 10f;
 
     private float distanceToBarForPoints = 1f;
 
@@ -34,19 +34,19 @@ public class RitualMinigamePrecision : RitualMinigame
     private Vector3 barMovementTarget;
 
     [SerializeField]
-    private Transform correctBarTransform;
+    private RectTransform correctBarTransform;
 
     [SerializeField]
-    private Transform playerTargetTransform;
+    private RectTransform playerTargetTransform;
 
     [SerializeField]
-    private Transform playerBallTransform;
+    private RectTransform playerBallTransform;
 
     [SerializeField]
-    private Transform topMaxDistanceBar;
+    private RectTransform topMaxDistanceBar;
 
     [SerializeField]
-    private Transform bottomMaxDistanceBar;
+    private RectTransform bottomMaxDistanceBar;
 
     void Update()
     {
@@ -64,8 +64,8 @@ public class RitualMinigamePrecision : RitualMinigame
 
     private void MoveCorrectBar()
     {
-        correctBarTransform.position = Vector3.SmoothDamp(
-            correctBarTransform.position,
+        correctBarTransform.anchoredPosition = Vector3.SmoothDamp(
+            correctBarTransform.anchoredPosition,
             barMovementTarget,
             ref barMovementVelocity,
             barMoveTime
@@ -74,9 +74,9 @@ public class RitualMinigamePrecision : RitualMinigame
 
     private void MovePlayerBall()
     {
-        playerBallTransform.position = Vector3.SmoothDamp(
-            playerBallTransform.position,
-            playerTargetTransform.position,
+        playerBallTransform.anchoredPosition = Vector3.SmoothDamp(
+            playerBallTransform.anchoredPosition,
+            playerTargetTransform.anchoredPosition,
             ref playerMovementVelocity,
             playerMoveTime
         );
@@ -93,7 +93,10 @@ public class RitualMinigamePrecision : RitualMinigame
 
             barMovementTarget = new Vector3(
                 0f,
-                Random.Range(bottomMaxDistanceBar.position.y, topMaxDistanceBar.position.y)
+                Random.Range(
+                    bottomMaxDistanceBar.anchoredPosition.y,
+                    topMaxDistanceBar.anchoredPosition.y
+                )
             );
         }
     }
@@ -107,10 +110,12 @@ public class RitualMinigamePrecision : RitualMinigame
             directionMult = -1f;
         }
 
-        playerTargetTransform.position = new Vector3(
+        //playerTargetTransform.rect.y = 5f;
+
+        playerTargetTransform.anchoredPosition = new Vector3(
             0f,
             Mathf.Clamp(
-                playerTargetTransform.position.y
+                playerTargetTransform.anchoredPosition.y
                     + (directionMult * playerTargetMoveSpeed * Time.deltaTime),
                 -playerTargetMaxVerticalMovement,
                 playerTargetMaxVerticalMovement
@@ -126,6 +131,7 @@ public class RitualMinigamePrecision : RitualMinigame
         )
         {
             correctZoneTime += Time.deltaTime;
+            Debug.Log("Correct Zone Time: " + correctZoneTime);
         }
 
         // Debug.Log(
@@ -148,11 +154,11 @@ public class RitualMinigamePrecision : RitualMinigame
         minigameTimer = 0f;
         correctZoneTime = 0f;
 
-        playerBallTransform.position = Vector3.zero;
-        playerTargetTransform.position = Vector3.zero;
-        correctBarTransform.position = Vector3.zero;
+        playerBallTransform.anchoredPosition = Vector3.zero;
+        playerTargetTransform.anchoredPosition = Vector3.zero;
+        correctBarTransform.anchoredPosition = Vector3.zero;
 
-        barMovementTarget = correctBarTransform.position;
+        barMovementTarget = correctBarTransform.anchoredPosition;
 
         inputHeld = false;
 
