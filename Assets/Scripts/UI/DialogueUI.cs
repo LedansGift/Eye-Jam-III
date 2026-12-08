@@ -27,13 +27,28 @@ public class DialogueUI : MonoBehaviour
     private CanvasGroupFader dialogueFader;
 
     [SerializeField]
-    private CanvasGroupFader actorSpriteFader;
+    private Canvas leftActorCanvas;
 
     [SerializeField]
-    private Animator actorSpriteAnimator;
+    private CanvasGroupFader leftActorSpriteFader;
 
     [SerializeField]
-    private Image dialogueFaceSprite;
+    private Animator leftActorSpriteAnimator;
+
+    [SerializeField]
+    private Image leftDialogueFaceSprite;
+
+    [SerializeField]
+    private Canvas rightActorCanvas;
+
+    [SerializeField]
+    private CanvasGroupFader rightActorSpriteFader;
+
+    [SerializeField]
+    private Animator rightActorSpriteAnimator;
+
+    [SerializeField]
+    private Image rightDialogueFaceSprite;
 
     private ActorSO currentActor;
     private ActorSO lastVisibleActor;
@@ -67,7 +82,8 @@ public class DialogueUI : MonoBehaviour
         dialogueFader = GetComponent<CanvasGroupFader>();
         dialogueFader.SetCanvasGroupAlpha(0f);
         dialogueFader.ToggleBlockRaycasts(false);
-        actorSpriteFader.SetCanvasGroupAlpha(0f);
+        leftActorSpriteFader.SetCanvasGroupAlpha(1f);
+        rightActorSpriteFader.SetCanvasGroupAlpha(1f);
         dialogueNoiseSource = GetComponent<AudioSource>();
     }
 
@@ -134,6 +150,23 @@ public class DialogueUI : MonoBehaviour
             return;
         }
 
+        if (actorSO.GetIsRightSideCharacter())
+        {
+            rightActorCanvas.sortingOrder = 2;
+            rightActorSpriteAnimator.SetBool("active", true);
+
+            leftActorCanvas.sortingOrder = 0;
+            leftActorSpriteAnimator.SetBool("active", false);
+        }
+        else
+        {
+            rightActorCanvas.sortingOrder = 0;
+            rightActorSpriteAnimator.SetBool("active", false);
+
+            leftActorCanvas.sortingOrder = 2;
+            leftActorSpriteAnimator.SetBool("active", true);
+        }
+
         currentActor = actorSO;
 
         currentDialogueNoise = actorSO.GetDialogueNoises();
@@ -197,20 +230,21 @@ public class DialogueUI : MonoBehaviour
         onTypingFinished();
     }
 
-    private IEnumerator ChangeSprites(Sprite newSprite)
+    private IEnumerator ChangeSprites(Image targetImage, Animator targetAnimator, Sprite newSprite)
     {
-        actorSpriteAnimator.SetTrigger("pulse");
+        targetAnimator.SetTrigger("pulse");
 
         yield return new WaitForSeconds(0.1f);
 
-        dialogueFaceSprite.sprite = newSprite;
+        targetImage.sprite = newSprite;
 
-        dialogueFaceSprite.SetNativeSize();
+        targetImage.SetNativeSize();
     }
 
     private void ResolveDialogueSprite(DialogueUIEventArgs dialogueUIEventArgs)
     {
         ActorSO currentActor = dialogueUIEventArgs.actorSO;
+
         if (currentActor.GetDialogueSprites().Length <= 0)
         {
             return;
@@ -224,26 +258,47 @@ public class DialogueUI : MonoBehaviour
             newSprite = currentActor.GetDialogueSprites()[dialogueUIEventArgs.dialogueSpriteIndex];
         }
 
+        // CanvasGroupFader activeFader = leftActorSpriteFader;
+
+        // if (currentActor.GetIsRightSideCharacter())
+        // {
+        //     activeFader = rightActorSpriteFader;
+        // }
+
         if (newSprite != null)
         {
-            if (newSprite == dialogueFaceSprite.sprite)
+            Image activeImage = leftDialogueFaceSprite;
+
+            if (currentActor.GetIsRightSideCharacter())
+            {
+                activeImage = rightDialogueFaceSprite;
+            }
+
+            if (newSprite == activeImage.sprite)
             {
                 return;
             }
 
-            StartCoroutine(ChangeSprites(newSprite));
+            Animator activeAnimator = leftActorSpriteAnimator;
 
-            if (!bDialogueSpriteActive)
+            if (currentActor.GetIsRightSideCharacter())
             {
-                actorSpriteFader.ToggleFade(true);
-                dialogueFaceSprite.sprite = newSprite;
-                bDialogueSpriteActive = true;
+                activeAnimator = rightActorSpriteAnimator;
             }
+
+            StartCoroutine(ChangeSprites(activeImage, activeAnimator, newSprite));
+
+            // if (!bDialogueSpriteActive)
+            // {
+            //     activeFader.ToggleFade(true);
+            //     activeImage.sprite = newSprite;
+            //     bDialogueSpriteActive = true;
+            // }
         }
         else
         {
-            actorSpriteFader.ToggleFade(false);
-            bDialogueSpriteActive = false;
+            // activeFader.ToggleFade(false);
+            // bDialogueSpriteActive = false;
         }
     }
 
@@ -278,14 +333,14 @@ public class DialogueUI : MonoBehaviour
             return;
         }
 
-        if (toggle)
-        {
-            dialogueFaceSprite.sprite = null;
-        }
+        // if (toggle)
+        // {
+        //     dialogueFaceSprite.sprite = null;
+        // }
 
         ClearDialogueText();
         SetActorName("", Color.black);
-        actorSpriteFader.ToggleFade(false);
+        //leftActorSpriteFader.ToggleFade(false);
         bDialogueSpriteActive = false;
         ToggleDialogueActive(toggle);
     }

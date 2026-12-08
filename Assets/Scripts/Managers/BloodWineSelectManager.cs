@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public enum WineType
@@ -12,6 +13,8 @@ public class BloodWineSelectManager : MonoBehaviour
 {
     private int fairThreatIncrease = 10;
     private int richThreatIncrease = 25;
+
+    private float minigameStartDelay = 4f;
 
     private WineType activeMinigameType;
 
@@ -48,9 +51,22 @@ public class BloodWineSelectManager : MonoBehaviour
 
     public void SelectWineType(WineType wineType)
     {
-        //Fade to black then start minigame
-
         activeMinigameType = wineType;
+
+        ScreenDarkenerUI.ToggleDarkness(true);
+
+        MainGameplayUI.ToggleGameplayUI(false);
+
+        OnToggleSelectUI?.Invoke(this, false);
+
+        StartCoroutine(DelayedMinigameStart(wineType));
+    }
+
+    private IEnumerator DelayedMinigameStart(WineType wineType)
+    {
+        yield return new WaitForSeconds(minigameStartDelay);
+
+        ScreenDarkenerUI.ToggleDarkness(false);
 
         minigameManager.StartEnthrallMinigame(wineType);
     }
@@ -67,6 +83,8 @@ public class BloodWineSelectManager : MonoBehaviour
         {
             AttributeManager.Instance.UpdateThreatValue(richThreatIncrease);
         }
+
+        MainGameplayUI.ToggleGameplayUI(true);
 
         CancelWineSelect();
     }

@@ -9,7 +9,7 @@ public enum RitualType
 }
 
 [Serializable]
-[CreateAssetMenu(fileName = "Ritual", menuName = "Blood Ritual", order = 1)]
+[CreateAssetMenu(fileName = "Ritual", menuName = "Blood Ritual", order = 0)]
 public class RitualSO : ScriptableObject
 {
     public string ritualName;

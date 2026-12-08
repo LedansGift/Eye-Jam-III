@@ -15,19 +15,16 @@ MonoBehaviour:
   dialogues:
   - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
     dialogue:
-    - Test Dialogue
-    - This swaps to another sprite.
-    - And this to yet another on!
-    - And now back to normal.
-    - Now we're gonna babble for a while
-    - Awawawe
-    - Awawaweawawa
-    - awaweaww
-    - awawaw
-    - Awawaweawawa
-    - awawaw
-    - awawaw
-    - awawaw
-    - awawaw
-    - awawaw
-    dialogueSprites: 00000000010000000200000000000000
+    - Welcome, little one.
+    - Did you wish to speak with me?
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - Oh....
+    - Y-yes, mistress!
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Do go on then.
+    - What are your plans?
+    dialogueSprites: 0000000000000000

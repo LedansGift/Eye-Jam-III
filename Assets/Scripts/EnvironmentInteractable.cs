@@ -11,9 +11,12 @@ public class EnvironmentInteractable
     private PlayerInteractor playerInteractor;
 
     [SerializeField]
-    private GameObject hoverOverVisual;
+    protected GameObject hoverOverVisual;
 
     public Action OnEnvironmentInteracted;
+
+    public Action OnEnvironmentEntered;
+    public Action OnEnvironmentExited;
 
     private void Awake()
     {
@@ -25,7 +28,7 @@ public class EnvironmentInteractable
         playerInteractor = PlayerInteractor.Instance;
     }
 
-    public void OnPointerClick(PointerEventData eventData)
+    public virtual void OnPointerClick(PointerEventData eventData)
     {
         if (playerInteractor.GetIsInteractorBusy())
         {
@@ -36,23 +39,25 @@ public class EnvironmentInteractable
         hoverOverVisual.SetActive(false);
     }
 
-    public void OnPointerEnter(PointerEventData eventData)
+    public virtual void OnPointerEnter(PointerEventData eventData)
     {
         if (playerInteractor.GetIsInteractorBusy())
         {
             return;
         }
 
+        OnEnvironmentEntered?.Invoke();
         hoverOverVisual.SetActive(true);
     }
 
-    public void OnPointerExit(PointerEventData eventData)
+    public virtual void OnPointerExit(PointerEventData eventData)
     {
         if (playerInteractor.GetIsInteractorBusy())
         {
             return;
         }
 
+        OnEnvironmentExited?.Invoke();
         hoverOverVisual.SetActive(false);
     }
 }

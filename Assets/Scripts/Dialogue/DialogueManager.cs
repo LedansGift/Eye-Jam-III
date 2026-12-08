@@ -63,6 +63,8 @@ public class DialogueManager : MonoBehaviour
         InputManager.Instance.OnSkipStartAction += InputManager_OnSkipStart;
         InputManager.Instance.OnSkipEndAction += InputManager_OnSkipEndStart;
 
+        MainGameplayUI.ToggleGameplayUI(false);
+
         ToggleDialogueUI(true);
         TryPlayNextDialogue();
     }
@@ -180,6 +182,8 @@ public class DialogueManager : MonoBehaviour
         bIsSkipping = false;
 
         ToggleDialogueUI(false);
+
+        MainGameplayUI.ToggleGameplayUI(true);
 
         if (!skipping)
         {

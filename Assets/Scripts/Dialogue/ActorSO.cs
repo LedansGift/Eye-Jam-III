@@ -6,6 +6,9 @@ using UnityEngine;
 public class ActorSO : ScriptableObject
 {
     [SerializeField]
+    private bool rightSideCharacter;
+
+    [SerializeField]
     private string actorName;
 
     [ColorUsage(true, true)]
@@ -17,6 +20,11 @@ public class ActorSO : ScriptableObject
 
     [SerializeField]
     private AudioClip dialogueNoises;
+
+    public bool GetIsRightSideCharacter()
+    {
+        return rightSideCharacter;
+    }
 
     public string GetActorName()
     {
