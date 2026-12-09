@@ -27,6 +27,9 @@ public class RitualMinigameTiming : RitualMinigame
     [SerializeField]
     private Animator daggerAnimator;
 
+    [SerializeField]
+    private ParticleSystem bloodFX;
+
     void Update()
     {
         if (isMinigameActive && !daggerAttack)
@@ -111,6 +114,8 @@ public class RitualMinigameTiming : RitualMinigame
         daggerCooldown = true;
 
         daggerAnimator.SetTrigger("thrust");
+
+        bloodFX.Play();
 
         timesAttacked++;
 

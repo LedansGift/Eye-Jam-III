@@ -15,6 +15,12 @@ public class ContractUI : MonoBehaviour
     [SerializeField]
     private CanvasGroupFader contractsFinishedFader;
 
+    [SerializeField]
+    private AudioClip burnSFX;
+
+    [SerializeField]
+    private ParticleSystem burnFX;
+
     void Start()
     {
         ContractManager.OnToggleContractUI += ToggleContractUI;
@@ -82,6 +88,8 @@ public class ContractUI : MonoBehaviour
 
         activeContract++;
         TrySetActiveContract(activeContract);
+
+        burnFX.Play();
     }
 
     private void ToggleContractUI(object sender, bool toggle)

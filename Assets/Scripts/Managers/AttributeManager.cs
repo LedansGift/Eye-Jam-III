@@ -32,6 +32,13 @@ public class AttributeManager : MonoBehaviour
         Instance = this;
     }
 
+    private void Start()
+    {
+        SetPower(SaveManager.Instance.GetPower());
+        SetPresence(SaveManager.Instance.GetPresence());
+        SetThreat(SaveManager.Instance.GetThreat());
+    }
+
     public bool EvaluateAttributeFailConditions()
     {
         if (
@@ -44,24 +51,45 @@ public class AttributeManager : MonoBehaviour
         return false;
     }
 
-    public void UpdatePowerValue(int amountChange)
+    private void SetPower(int newPower)
     {
-        powerValue = Mathf.Clamp(powerValue + amountChange, 0, POWER_MAX);
+        powerValue = Mathf.Clamp(newPower, 0, POWER_MAX);
 
         OnNewPowerValue?.Invoke(this, (float)powerValue / POWER_MAX);
     }
 
-    public void UpdatePresenceValue(int amountChange)
+    private void SetPresence(int newPresence)
     {
-        presenceValue = Mathf.Clamp(presenceValue + amountChange, 0, PRESENCE_MAX);
+        presenceValue = Mathf.Clamp(newPresence, 0, PRESENCE_MAX);
 
         OnNewPresenceValue?.Invoke(this, (float)presenceValue / PRESENCE_MAX);
     }
 
-    public void UpdateThreatValue(int amountChange)
+    private void SetThreat(int newThreat)
     {
-        threatValue = Mathf.Clamp(threatValue + amountChange, 0, THREAT_MAX);
+        threatValue = Mathf.Clamp(newThreat, 0, THREAT_MAX);
 
         OnNewThreatValue?.Invoke(this, (float)threatValue / THREAT_MAX);
+    }
+
+    public void UpdatePowerValue(int amountChange)
+    {
+        SetPower(powerValue + amountChange);
+
+        SaveManager.Instance.SetPower(powerValue);
+    }
+
+    public void UpdatePresenceValue(int amountChange)
+    {
+        SetPresence(presenceValue + amountChange);
+
+        SaveManager.Instance.SetPresence(presenceValue);
+    }
+
+    public void UpdateThreatValue(int amountChange)
+    {
+        SetThreat(threatValue + amountChange);
+
+        SaveManager.Instance.SetThreat(threatValue);
     }
 }

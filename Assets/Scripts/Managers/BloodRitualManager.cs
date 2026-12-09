@@ -9,7 +9,7 @@ public class BloodRitualManager : MonoBehaviour
     private EnvironmentInteractable ritualInteract;
 
     public static EventHandler<bool> OnToggleRitualUI;
-    public static EventHandler<RitualType> OnInitiateRitual;
+    public static EventHandler<RitualSO> OnInitiateRitual;
 
     void Start()
     {
@@ -39,7 +39,7 @@ public class BloodRitualManager : MonoBehaviour
     {
         activeRitual = ritual;
 
-        OnInitiateRitual?.Invoke(this, ritual.ritualType);
+        OnInitiateRitual?.Invoke(this, ritual);
     }
 
     public void FinishRitual(float ritualEffectiveness)

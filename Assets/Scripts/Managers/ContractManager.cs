@@ -13,6 +13,7 @@ public class ContractManager : MonoBehaviour
     void Start()
     {
         contractInteract.OnEnvironmentInteracted += OpenContracts;
+        contractsFinished = false;
     }
 
     void OnDisable()
@@ -46,6 +47,12 @@ public class ContractManager : MonoBehaviour
         if (contract.soulContract)
         {
             //Permanently record soul mark taken
+            SaveManager.Instance.IncrementSoulCompromised();
         }
+    }
+
+    public bool AreContractsFinished()
+    {
+        return contractsFinished;
     }
 }

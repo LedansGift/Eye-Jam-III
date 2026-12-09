@@ -3,6 +3,9 @@ using UnityEngine;
 
 public class BloodManager : MonoBehaviour
 {
+    [SerializeField]
+    private bool gameStartBloodAdd = true;
+
     private int currentBlood;
     private const int GAME_START_BLOOD = 100;
 
@@ -24,13 +27,22 @@ public class BloodManager : MonoBehaviour
 
     private void Start()
     {
-        SetNewBloodAmount(GAME_START_BLOOD);
+        if (gameStartBloodAdd)
+        {
+            SetNewBloodAmount(GAME_START_BLOOD);
+        }
+        else
+        {
+            SetNewBloodAmount(SaveManager.Instance.GetBloodAmount());
+        }
     }
 
     private void SetNewBloodAmount(int newBlood)
     {
         currentBlood = newBlood;
         OnNewBloodAmount?.Invoke(this, currentBlood);
+
+        SaveManager.Instance.SetBloodAmount(currentBlood);
     }
 
     public bool HasBloodAmount(int bloodAmount)

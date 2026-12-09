@@ -75,6 +75,8 @@ public class EnthrallMinigameManager : MonoBehaviour
         minigameActive = true;
         OnStartTimerUI?.Invoke(this, minigameDuration);
         minigameSpawners[(int)wineType].StartSpawner();
+
+        CursorManager.SetEnthrallCursor(true);
     }
 
     public void EnthrallTarget()
@@ -114,6 +116,8 @@ public class EnthrallMinigameManager : MonoBehaviour
         minigameSpawners[(int)activeMinigame].CleanupSpawner();
 
         OnToggleMinigameUI?.Invoke(this, false);
+
+        CursorManager.SetEnthrallCursor(false);
 
         ScreenDarkenerUI.ToggleDarkness(false);
 

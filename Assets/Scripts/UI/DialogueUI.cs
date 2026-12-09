@@ -10,7 +10,8 @@ public class DialogueUI : MonoBehaviour
 {
     private bool bIsDialogueActive = false;
     private bool isTyping = false;
-    private bool bDialogueSpriteActive = false;
+
+    //private bool bDialogueSpriteActive = false;
     private bool bPlayDialogueNoises = true;
 
     private int charsBetweenDialogueNoises = 3;
@@ -341,7 +342,7 @@ public class DialogueUI : MonoBehaviour
         ClearDialogueText();
         SetActorName("", Color.black);
         //leftActorSpriteFader.ToggleFade(false);
-        bDialogueSpriteActive = false;
+        //bDialogueSpriteActive = false;
         ToggleDialogueActive(toggle);
     }
 }

@@ -11,6 +11,7 @@ public enum WineType
 
 public class BloodWineSelectManager : MonoBehaviour
 {
+    private bool wineHarvested = false;
     private int fairThreatIncrease = 10;
     private int richThreatIncrease = 25;
 
@@ -29,6 +30,8 @@ public class BloodWineSelectManager : MonoBehaviour
     {
         wineInteract.OnEnvironmentInteracted += OpenWineSelect;
         minigameManager.OnMinigameFinished += FinishMinigame;
+
+        wineHarvested = false;
     }
 
     void OnDisable()
@@ -39,6 +42,12 @@ public class BloodWineSelectManager : MonoBehaviour
 
     private void OpenWineSelect()
     {
+        if (wineHarvested)
+        {
+            //Popup bark for wine has been harvested this week already
+            return;
+        }
+
         PlayerInteractor.Instance.SetInteractorBusy(true);
         OnToggleSelectUI?.Invoke(this, true);
     }
@@ -86,6 +95,13 @@ public class BloodWineSelectManager : MonoBehaviour
 
         MainGameplayUI.ToggleGameplayUI(true);
 
+        wineHarvested = true;
+
         CancelWineSelect();
+    }
+
+    public bool HasWineBeenHarvested()
+    {
+        return wineHarvested;
     }
 }

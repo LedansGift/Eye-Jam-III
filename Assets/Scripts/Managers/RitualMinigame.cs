@@ -63,6 +63,9 @@ public abstract class RitualMinigame : MonoBehaviour
     {
         isMinigameActive = false;
 
+        minigameFader.ToggleFade(false);
+        minigameFader.ToggleBlockRaycasts(false);
+
         OnMinigameFinished?.Invoke(this, DetermineRitualEffectiveness(ritualEffectiveness));
     }
 

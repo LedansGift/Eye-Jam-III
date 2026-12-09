@@ -4,12 +4,18 @@ using UnityEngine;
 public class RitualMinigameManager : MonoBehaviour
 {
     private float minigameStartDelay = 3f;
+    private float minigameEndDelay = 5f;
+
+    private RitualSO activeRitual;
     private RitualMinigame activeMinigame;
 
     private BloodRitualManager ritualManager;
 
     [SerializeField]
     private CanvasGroupFader fader;
+
+    [SerializeField]
+    private RitualResultsUI resultsUI;
 
     [SerializeField]
     private RitualMinigame[] ritualMinigames;
@@ -28,7 +34,7 @@ public class RitualMinigameManager : MonoBehaviour
         StopAllCoroutines();
     }
 
-    private void InitiateRitualSequence(object sender, RitualType ritualType)
+    private void InitiateRitualSequence(object sender, RitualSO ritual)
     {
         if (!ritualManager)
         {
@@ -43,9 +49,11 @@ public class RitualMinigameManager : MonoBehaviour
         fader.ToggleFade(true);
         fader.ToggleBlockRaycasts(true);
 
-        activeMinigame = ritualMinigames[(int)ritualType];
+        activeRitual = ritual;
 
-        activeMinigame.OnMinigameFinished += FinishMinigame;
+        activeMinigame = ritualMinigames[(int)ritual.ritualType];
+
+        activeMinigame.OnMinigameFinished += DisplayResults;
 
         StartCoroutine(DelayedMinigameStart(activeMinigame));
     }
@@ -57,10 +65,31 @@ public class RitualMinigameManager : MonoBehaviour
         ritualMinigame.StartMinigame();
     }
 
-    private void FinishMinigame(object sender, float ritualEffectiveness)
+    private void DisplayResults(object sender, float ritualEffectiveness)
     {
-        activeMinigame.OnMinigameFinished -= FinishMinigame;
+        activeMinigame.OnMinigameFinished -= DisplayResults;
 
+        resultsUI.SetRitualResults(
+            ritualEffectiveness,
+            Mathf.RoundToInt(activeRitual.powerAdjust * ritualEffectiveness),
+            Mathf.RoundToInt(activeRitual.presenceAdjust * ritualEffectiveness),
+            Mathf.RoundToInt(activeRitual.threatAdjust * ritualEffectiveness)
+        );
+
+        resultsUI.ToggleFader(true);
+        StartCoroutine(DelayedMinigameFinish(ritualEffectiveness));
+    }
+
+    private IEnumerator DelayedMinigameFinish(float ritualEffectiveness)
+    {
+        yield return new WaitForSeconds(minigameEndDelay);
+
+        FinishMinigame(ritualEffectiveness);
+    }
+
+    private void FinishMinigame(float ritualEffectiveness)
+    {
+        resultsUI.ToggleFader(false);
         fader.ToggleFade(false);
         fader.ToggleBlockRaycasts(false);
 

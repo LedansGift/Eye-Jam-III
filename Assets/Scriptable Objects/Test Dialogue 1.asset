@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96b5317de6fe1964eba54be1a3dde619, type: 3}
+  m_Name: Test Dialogue 1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  dialogues:
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Do get on with your work.
+    - We will talk later.
+    dialogueSprites: 0000000000000000

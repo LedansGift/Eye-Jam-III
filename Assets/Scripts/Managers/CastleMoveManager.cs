@@ -48,6 +48,27 @@ public class CastleMoveManager : MonoBehaviour
         );
     }
 
+    private void ResolveMoverButtons()
+    {
+        if (currentPosition <= 0)
+        {
+            leftMover.gameObject.SetActive(false);
+        }
+        else
+        {
+            leftMover.gameObject.SetActive(true);
+        }
+
+        if (currentPosition >= 2)
+        {
+            rightMover.gameObject.SetActive(false);
+        }
+        else
+        {
+            rightMover.gameObject.SetActive(true);
+        }
+    }
+
     private void TryMoveLeft()
     {
         if (currentPosition <= 0)
@@ -58,6 +79,8 @@ public class CastleMoveManager : MonoBehaviour
         currentPosition--;
 
         castleTargetPosition = new Vector3(castleEnvironmentPositions[currentPosition], 0f, 0f);
+
+        ResolveMoverButtons();
     }
 
     private void TryMoveRight()
@@ -70,5 +93,7 @@ public class CastleMoveManager : MonoBehaviour
         currentPosition++;
 
         castleTargetPosition = new Vector3(castleEnvironmentPositions[currentPosition], 0f, 0f);
+
+        ResolveMoverButtons();
     }
 }
