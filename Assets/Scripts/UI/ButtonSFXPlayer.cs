@@ -2,13 +2,11 @@ using UnityEngine;
 
 public class ButtonSFXPlayer : MonoBehaviour
 {
-    private float clickSfxVolume = 1f;
-
     [SerializeField]
-    private AudioClip clickSFX;
+    private SFXObject clickSFX;
 
     public void ClickSound()
     {
-        AudioManager.PlaySFX(clickSFX, clickSfxVolume, 0, Camera.main.transform.position);
+        AudioManager.PlaySFX(clickSFX, Camera.main.transform.position);
     }
 }

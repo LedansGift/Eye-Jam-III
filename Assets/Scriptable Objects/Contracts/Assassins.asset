@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 610e2182177be4744925a9a02c989177, type: 3}
+  m_Name: Assassins
+  m_EditorClassIdentifier: Assembly-CSharp::ContractSO
+  contractName: Assassins
+  contractDesc: "Thereupon, a cadre of skilled blades will be tasked with slaying
+    any rumourmongers, or other personages that conspire against the estate. \n\nLack
+    of funds will require hiring of rogue personnel, such as killers on the run."
+  powerAdjust: 5
+  presenceAdjust: -20
+  threatAdjust: 20
+  soulContract: 0

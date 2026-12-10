@@ -30,10 +30,14 @@ public abstract class RitualMinigame : MonoBehaviour
 
     protected virtual float DetermineRitualEffectiveness(float ritualEffectiveness)
     {
-        return AdditionalMath.Remap(
-            ritualEffectiveness,
-            0f,
-            1f,
+        return Mathf.Clamp(
+            AdditionalMath.Remap(
+                ritualEffectiveness,
+                0f,
+                1f,
+                RITUAL_EFFECTIVENESS_MIN,
+                RITUAL_EFFECTIVENESS_MAX
+            ),
             RITUAL_EFFECTIVENESS_MIN,
             RITUAL_EFFECTIVENESS_MAX
         );

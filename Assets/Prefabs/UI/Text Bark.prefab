@@ -52,6 +52,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8137ff8fd3b8f1a46a3edd9d9ce43705, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TextBarkUI
+  barkTransform: {fileID: 3848161952345923371}
   barkTextMesh: {fileID: 1866709525701710422}
   fader: {fileID: 1917221083629295591}
 --- !u!225 &3428600005363379860

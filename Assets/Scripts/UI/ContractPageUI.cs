@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -9,47 +10,83 @@ public class ContractPageUI : MonoBehaviour
     private ContractSO contractSO;
 
     [SerializeField]
+    private TextMeshProUGUI contractTitle;
+
+    [SerializeField]
+    private TextMeshProUGUI contractDesc;
+
+    [SerializeField]
+    private GameObject powerUI;
+
+    [SerializeField]
+    private TextMeshProUGUI powerText;
+
+    [SerializeField]
+    private GameObject presenceUI;
+
+    [SerializeField]
+    private TextMeshProUGUI presenceText;
+
+    [SerializeField]
+    private GameObject threatUI;
+
+    [SerializeField]
+    private TextMeshProUGUI threatText;
+
+    [SerializeField]
     private Animator contractAnimator;
-
-    [SerializeField]
-    private Button signButton;
-
-    [SerializeField]
-    private Button burnButton;
-
-    private void SetButtonInteractability(bool toggle)
-    {
-        signButton.interactable = toggle;
-        burnButton.interactable = toggle;
-    }
 
     public void SetupContract(ContractUI contractUI)
     {
         this.contractUI = contractUI;
 
-        SetButtonInteractability(false);
+        contractTitle.text = contractSO.contractName;
+        contractDesc.text = contractSO.contractDesc;
+
+        powerUI.SetActive(contractSO.powerAdjust != 0);
+        presenceUI.SetActive(contractSO.presenceAdjust != 0);
+        threatUI.SetActive(contractSO.threatAdjust != 0);
+
+        string powerPre = "";
+
+        if (contractSO.powerAdjust > 0)
+        {
+            powerPre = "+";
+        }
+
+        powerText.text = powerPre + contractSO.powerAdjust.ToString();
+
+        string presencePre = "";
+
+        if (contractSO.presenceAdjust > 0)
+        {
+            presencePre = "+";
+        }
+
+        presenceText.text = presencePre + contractSO.presenceAdjust.ToString() + "%";
+
+        string threatPre = "";
+
+        if (contractSO.threatAdjust > 0)
+        {
+            threatPre = "+";
+        }
+
+        threatText.text = threatPre + contractSO.threatAdjust.ToString() + "%";
     }
 
     public void SignContract()
     {
-        SetButtonInteractability(false);
-
         contractAnimator.SetTrigger("sign");
-        contractUI.EnactContract(this);
     }
 
     public void BurnContract()
     {
-        SetButtonInteractability(false);
-
         contractAnimator.SetTrigger("burn");
-        contractUI.BurnContract();
     }
 
     public void SummonContract()
     {
-        SetButtonInteractability(true);
-
         contractAnimator.SetTrigger("summon");
     }
 

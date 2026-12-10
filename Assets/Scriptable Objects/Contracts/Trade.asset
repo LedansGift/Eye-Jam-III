@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 610e2182177be4744925a9a02c989177, type: 3}
+  m_Name: Trade
+  m_EditorClassIdentifier: Assembly-CSharp::ContractSO
+  contractName: Trade Agreement
+  contractDesc: "Forthwith, a trade deal shall be commenced between the local townships
+    and the manor. \n\nThe manor shall receive candle wax, sharp blades, and chalk;
+    while sending out pulverised bone, \u201Cwine\u201D, and waxy hides."
+  powerAdjust: 5
+  presenceAdjust: 10
+  threatAdjust: -10
+  soulContract: 0

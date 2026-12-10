@@ -1,25 +1,42 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class BloodUI : MonoBehaviour
 {
-    private int targetBloodAmount = 0;
-    private int displayedBloodAmount = 0;
+    protected int targetBloodAmount = 0;
+    protected int displayedBloodAmount = 0;
+
+    private int MAX_BLOOD = 250;
+
     private float numberUpdateTimer = 0f;
+    private float bloodSliderAdjustSpeed = 0.2f;
 
     private const float TIME_BETWEEN_NUMBER_CHANGE = 0.015f;
 
     [SerializeField]
+    protected Transform barkSpawnPoint;
+
+    [SerializeField]
     private TextMeshProUGUI bloodNumberText;
 
-    private void Awake()
+    [SerializeField]
+    private TextMeshProUGUI bloodNumberTextOverlay;
+
+    [SerializeField]
+    private Slider bloodSlider;
+
+    protected virtual void Awake()
     {
         BloodManager.OnNewBloodAmount += UpdateBloodNumber;
+    }
 
+    private void Start()
+    {
         SetDisplayBlood(displayedBloodAmount);
     }
 
-    void OnDisable()
+    protected virtual void OnDisable()
     {
         BloodManager.OnNewBloodAmount -= UpdateBloodNumber;
     }
@@ -27,6 +44,7 @@ public class BloodUI : MonoBehaviour
     void Update()
     {
         CheckDisplayBloodUpdate();
+        UpdateBloodSlider();
     }
 
     private void CheckDisplayBloodUpdate()
@@ -53,6 +71,22 @@ public class BloodUI : MonoBehaviour
         }
     }
 
+    private void UpdateBloodSlider()
+    {
+        float targetBloodRatio = Mathf.Clamp01((float)targetBloodAmount / MAX_BLOOD);
+
+        if (bloodSlider.value == targetBloodRatio)
+        {
+            return;
+        }
+
+        bloodSlider.value = Mathf.MoveTowards(
+            bloodSlider.value,
+            targetBloodRatio,
+            bloodSliderAdjustSpeed * Time.deltaTime
+        );
+    }
+
     private void UpdateDisplayedBloodCount(int countChange)
     {
         displayedBloodAmount += countChange;
@@ -62,6 +96,7 @@ public class BloodUI : MonoBehaviour
     private void SetDisplayBlood(int bloodNumber)
     {
         bloodNumberText.text = bloodNumber.ToString();
+        bloodNumberTextOverlay.text = bloodNumber.ToString();
     }
 
     private void UpdateBloodNumber(object sender, int newBlood)
@@ -69,5 +104,22 @@ public class BloodUI : MonoBehaviour
         targetBloodAmount = newBlood;
         //Play SFX / VFX
         //Display floating text for amount gained / lost
+
+        int bloodChange = targetBloodAmount - displayedBloodAmount;
+
+        Color textColour = Color.softGreen;
+
+        if (bloodChange < 0)
+        {
+            textColour = Color.crimson;
+        }
+
+        TextBarkManager.SpawnBark(
+            barkSpawnPoint.position,
+            Vector2.up,
+            bloodChange.ToString(),
+            textColour,
+            TextBarkSize.small
+        );
     }
 }

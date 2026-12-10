@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public class DayManagerUI : MonoBehaviour
@@ -8,17 +9,28 @@ public class DayManagerUI : MonoBehaviour
     [SerializeField]
     private CanvasGroupFader confirmDayEndFader;
 
+    [SerializeField]
+    private CanvasGroupFader loadingScreenFader;
+
+    [SerializeField]
+    private Animator dayEndAnimator;
+
     private void Start()
     {
         DayManager.OnToggleConfirmationUI += ToggleConfirmationUI;
+        DayManager.OnToggleLoadingScreenUI += ToggleLoadingScreenUI;
 
         confirmDayEndFader.SetCanvasGroupAlpha(0f);
         confirmDayEndFader.ToggleBlockRaycasts(false);
+
+        loadingScreenFader.SetCanvasGroupAlpha(0f);
+        loadingScreenFader.ToggleBlockRaycasts(false);
     }
 
     void OnDisable()
     {
         DayManager.OnToggleConfirmationUI -= ToggleConfirmationUI;
+        DayManager.OnToggleLoadingScreenUI -= ToggleLoadingScreenUI;
     }
 
     public void EndDay()
@@ -50,5 +62,40 @@ public class DayManagerUI : MonoBehaviour
 
         confirmDayEndFader.ToggleFade(toggle);
         confirmDayEndFader.ToggleBlockRaycasts(toggle);
+    }
+
+    private void ToggleLoadingScreenUI(object sender, bool weekFailed)
+    {
+        loadingScreenFader.ToggleFade(true);
+        loadingScreenFader.ToggleBlockRaycasts(true);
+
+        StartCoroutine(DelayedAnimPlay(weekFailed));
+    }
+
+    private IEnumerator DelayedAnimPlay(bool weekFailed)
+    {
+        yield return new WaitForSeconds(3f);
+        if (weekFailed)
+        {
+            dayEndAnimator.SetTrigger("fail");
+        }
+        else
+        {
+            dayEndAnimator.SetTrigger("proceed");
+        }
+    }
+
+    public void FinishWeek()
+    {
+        ScreenDarkenerUI.ToggleDarkness(true);
+
+        dayManager.LoadNextScene();
+    }
+
+    public void RestartGame()
+    {
+        ScreenDarkenerUI.ToggleDarkness(true);
+
+        dayManager.RestartGame();
     }
 }

@@ -41,6 +41,37 @@ public class RitualPageUI : MonoBehaviour
     [SerializeField]
     private TextMeshProUGUI ritualThreatText;
 
+    private void SetAttributeText(
+        TextMeshProUGUI textMesh,
+        int attributeValue,
+        bool percentage = true
+    )
+    {
+        string preString = "+ ";
+        if (attributeValue < 0)
+        {
+            preString = "- ";
+        }
+
+        if (percentage)
+        {
+            textMesh.text =
+                preString
+                + Mathf.Abs(Mathf.RoundToInt(attributeValue * 0.5f)).ToString()
+                + "% ~ "
+                + Mathf.Abs(attributeValue).ToString()
+                + "%";
+        }
+        else
+        {
+            textMesh.text =
+                preString
+                + Mathf.Abs(Mathf.RoundToInt(attributeValue * 0.5f)).ToString()
+                + " ~ "
+                + Mathf.Abs(attributeValue).ToString();
+        }
+    }
+
     public void SetupRitualPage(RitualSO ritual)
     {
         this.ritual = ritual;
@@ -57,9 +88,21 @@ public class RitualPageUI : MonoBehaviour
         ritualNameText.text = ritual.ritualName;
         ritualDescriptionText.text = ritual.ritualDescription;
         ritualCostText.text = ritual.bloodCost.ToString();
-        ritualPowerText.text = ritual.powerAdjust.ToString();
-        ritualPresenceText.text = ritual.presenceAdjust.ToString();
-        ritualThreatText.text = ritual.threatAdjust.ToString();
+
+        if (ritual.apocalypticRitual)
+        {
+            ritualPowerText.text = ritual.powerAdjust.ToString();
+            ritualPresenceText.text = ritual.presenceAdjust.ToString();
+            ritualThreatText.text = ritual.threatAdjust.ToString();
+        }
+        else
+        {
+            SetAttributeText(ritualPowerText, ritual.powerAdjust, false);
+
+            SetAttributeText(ritualPresenceText, ritual.presenceAdjust);
+
+            SetAttributeText(ritualThreatText, ritual.threatAdjust);
+        }
 
         //Enable not enough blood marker
     }

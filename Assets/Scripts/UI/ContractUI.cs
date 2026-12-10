@@ -1,5 +1,7 @@
 using System;
+using System.Collections;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class ContractUI : MonoBehaviour
 {
@@ -14,6 +16,12 @@ public class ContractUI : MonoBehaviour
 
     [SerializeField]
     private CanvasGroupFader contractsFinishedFader;
+
+    [SerializeField]
+    private Button signButton;
+
+    [SerializeField]
+    private Button burnButton;
 
     [SerializeField]
     private AudioClip burnSFX;
@@ -36,11 +44,19 @@ public class ContractUI : MonoBehaviour
         }
 
         TrySetActiveContract(activeContract);
+
+        SetButtonInteractability(false);
     }
 
     void OnDisable()
     {
         ContractManager.OnToggleContractUI -= ToggleContractUI;
+    }
+
+    private void SetButtonInteractability(bool toggle)
+    {
+        signButton.interactable = toggle;
+        burnButton.interactable = toggle;
     }
 
     private void TrySetActiveContract(int activeContractIndex)
@@ -50,10 +66,20 @@ public class ContractUI : MonoBehaviour
             contractsFinishedFader.ToggleFade(true);
             activeContractIndex = -1;
             contractManager.SetContractsFinished();
+            SetButtonInteractability(false);
             return;
         }
 
+        StartCoroutine(ButtonInteractDelay());
+
         contractPages[activeContractIndex].SummonContract();
+    }
+
+    private IEnumerator ButtonInteractDelay()
+    {
+        SetButtonInteractability(false);
+        yield return new WaitForSeconds(2f);
+        SetButtonInteractability(true);
     }
 
     public void CloseMenu()
@@ -63,17 +89,23 @@ public class ContractUI : MonoBehaviour
             Debug.Log("No Contract Manager");
         }
 
+        StopAllCoroutines();
+
         contractManager.CloseContracts();
     }
 
-    public void EnactContract(ContractPageUI pageUI)
+    public void EnactContract()
     {
         if (!contractManager)
         {
             Debug.Log("No Contract Manager");
         }
 
-        contractManager.EnactContract(pageUI.GetContractSO());
+        ContractPageUI activePage = contractPages[activeContract];
+
+        activePage.SignContract();
+
+        contractManager.EnactContract(activePage.GetContractSO());
 
         activeContract++;
         TrySetActiveContract(activeContract);
@@ -85,6 +117,10 @@ public class ContractUI : MonoBehaviour
         {
             Debug.Log("No Contract Manager");
         }
+
+        ContractPageUI activePage = contractPages[activeContract];
+
+        activePage.BurnContract();
 
         activeContract++;
         TrySetActiveContract(activeContract);
@@ -101,5 +137,7 @@ public class ContractUI : MonoBehaviour
 
         uiFader.ToggleFade(toggle);
         uiFader.ToggleBlockRaycasts(toggle);
+
+        SetButtonInteractability(toggle);
     }
 }

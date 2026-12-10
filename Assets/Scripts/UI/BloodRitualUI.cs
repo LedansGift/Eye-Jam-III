@@ -17,10 +17,22 @@ public class BloodRitualUI : MonoBehaviour
     private float angleBetweenPages = 20f;
 
     [SerializeField]
+    private Color bloodAvailableColour;
+
+    [SerializeField]
+    private Color bloodUnavailableColour;
+
+    [SerializeField]
     private CanvasGroupFader ritualFader;
 
     [SerializeField]
     private TextMeshProUGUI pageCounter;
+
+    [SerializeField]
+    private TextMeshProUGUI bloodCostText;
+
+    [SerializeField]
+    private TextMeshProUGUI bloodCostTextUnderlay;
 
     [SerializeField]
     private Button startRitualButton;
@@ -33,6 +45,9 @@ public class BloodRitualUI : MonoBehaviour
 
     [SerializeField]
     private RitualSO[] rituals;
+
+    [SerializeField]
+    private SFXObject papersMoveSFX;
 
     private void Start()
     {
@@ -87,17 +102,38 @@ public class BloodRitualUI : MonoBehaviour
         ritualFader.ToggleFade(toggle);
         ritualFader.ToggleBlockRaycasts(toggle);
 
+        AudioManager.PlaySFX(papersMoveSFX, Camera.main.transform.position);
+
         if (toggle)
         {
             UpdateRitualPages();
         }
 
         UpdateStartRitualButton();
+        UpdateBloodCostText();
     }
 
     private void UpdateStartRitualButton()
     {
         startRitualButton.interactable = pageUIs[activeRitualPageIndex].GetRitualAvailability();
+    }
+
+    private void UpdateBloodCostText()
+    {
+        if (
+            BloodManager.Instance
+            && BloodManager.Instance.HasBloodAmount(rituals[activeRitualPageIndex].bloodCost)
+        )
+        {
+            bloodCostText.color = bloodAvailableColour;
+        }
+        else
+        {
+            bloodCostText.color = bloodUnavailableColour;
+        }
+
+        bloodCostText.text = rituals[activeRitualPageIndex].bloodCost.ToString();
+        bloodCostTextUnderlay.text = rituals[activeRitualPageIndex].bloodCost.ToString();
     }
 
     private void UpdateRitualPages()
@@ -127,6 +163,7 @@ public class BloodRitualUI : MonoBehaviour
         UpdateStartRitualButton();
 
         UpdatePageCounter();
+        UpdateBloodCostText();
     }
 
     public void SelectPreviousRitual()
@@ -138,6 +175,7 @@ public class BloodRitualUI : MonoBehaviour
         UpdateStartRitualButton();
 
         UpdatePageCounter();
+        UpdateBloodCostText();
     }
 
     public void CommenceChosenRitual()

@@ -59,12 +59,7 @@ public class CinematicManager : MonoBehaviour
         {
             PlaySFXSO sfx = currentCinematicNode as PlaySFXSO;
 
-            AudioManager.PlaySFX(
-                sfx.soundEffect,
-                sfx.sfxVolume,
-                sfx.sfxPitch,
-                Camera.main.transform.position
-            );
+            AudioManager.PlaySFX(sfx.sFXObject, Camera.main.transform.position);
 
             TryPlayNextNode();
         }

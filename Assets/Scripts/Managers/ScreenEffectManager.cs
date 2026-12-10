@@ -16,7 +16,7 @@ public class ScreenEffectManager : MonoBehaviour
     private CanvasGroupFader darknessFader;
 
     [SerializeField]
-    private AudioClip screenFlashSFX;
+    private SFXObject screenFlashSFX;
 
     private Action OnEffectComplete;
 
@@ -72,7 +72,7 @@ public class ScreenEffectManager : MonoBehaviour
                 break;
             case ScreenEffect.whiteFlash:
                 effectAnimator?.SetTrigger("flash");
-                AudioManager.PlaySFX(screenFlashSFX, 1f, 5, Camera.main.transform.position);
+                AudioManager.PlaySFX(screenFlashSFX, Camera.main.transform.position);
                 OnEffectComplete();
                 break;
             case ScreenEffect.fadeFromBlack:

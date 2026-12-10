@@ -12,7 +12,13 @@ public class EnthrallGameplayUI : MonoBehaviour
     private TextMeshProUGUI timerText;
 
     [SerializeField]
-    private TextMeshProUGUI bloodText;
+    private EnthrallBloodUI bloodUI;
+
+    // [SerializeField]
+    // private TextMeshProUGUI bloodText;
+
+    // [SerializeField]
+    // private TextMeshProUGUI bloodTextOverlay;
 
     [SerializeField]
     private CanvasGroupFader uiFader;
@@ -52,7 +58,10 @@ public class EnthrallGameplayUI : MonoBehaviour
 
     private void UpdateBlood(object sender, int bloodAmount)
     {
-        bloodText.text = bloodAmount.ToString();
+        // bloodText.text = bloodAmount.ToString();
+        // bloodTextOverlay.text = bloodAmount.ToString();
+
+        bloodUI.UpdateBloodNumber(bloodAmount);
     }
 
     private void StartTimer(object sender, float timerDuration)
@@ -69,7 +78,8 @@ public class EnthrallGameplayUI : MonoBehaviour
 
         if (toggle)
         {
-            bloodText.text = "0";
+            //bloodText.text = "0";
+            bloodUI.UpdateBloodNumber(0);
         }
     }
 }

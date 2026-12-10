@@ -369,7 +369,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 536cfe46280218549b00164721810113, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonSFXPlayer
-  clickSFX: {fileID: 8300000, guid: d96a2cef153dca446ba13df205cba0cd, type: 3}
+  clickSFX: {fileID: 11400000, guid: edebfa36968ede54ba13f6a0ff479744, type: 2}
 --- !u!1 &6602546844245699910
 GameObject:
   m_ObjectHideFlags: 0

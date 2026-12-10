@@ -16,6 +16,9 @@ public class CastleMoveManager : MonoBehaviour
     private Transform castleTransform;
 
     [SerializeField]
+    private Transform castleMover;
+
+    [SerializeField]
     private EnvironmentInteractable leftMover;
 
     [SerializeField]
@@ -25,12 +28,16 @@ public class CastleMoveManager : MonoBehaviour
     {
         leftMover.OnEnvironmentInteracted += TryMoveLeft;
         rightMover.OnEnvironmentInteracted += TryMoveRight;
+
+        EnthrallMinigameManager.OnToggleCastleVisuals += ToggleMovers;
     }
 
     void OnDisable()
     {
         leftMover.OnEnvironmentInteracted -= TryMoveLeft;
         rightMover.OnEnvironmentInteracted -= TryMoveRight;
+
+        EnthrallMinigameManager.OnToggleCastleVisuals -= ToggleMovers;
     }
 
     private void Update()
@@ -95,5 +102,10 @@ public class CastleMoveManager : MonoBehaviour
         castleTargetPosition = new Vector3(castleEnvironmentPositions[currentPosition], 0f, 0f);
 
         ResolveMoverButtons();
+    }
+
+    private void ToggleMovers(object sender, bool toggle)
+    {
+        castleMover.gameObject.SetActive(toggle);
     }
 }

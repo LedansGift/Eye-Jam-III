@@ -13,6 +13,9 @@ public class VampireInteractManager : MonoBehaviour
     [SerializeField]
     private ConversationSO[] availableConversations;
 
+    [SerializeField]
+    private SFXObject conversationStartSFX;
+
     private void Start()
     {
         vampireInteract.OnEnvironmentInteracted += TryStartConversation;
@@ -26,6 +29,8 @@ public class VampireInteractManager : MonoBehaviour
     private void StartConversation(ConversationSO conversation)
     {
         PlayerInteractor.Instance.SetInteractorBusy(true);
+
+        AudioManager.PlaySFX(conversationStartSFX, Camera.main.transform.position);
 
         CinematicManager.Instance.PlayCinematic(conversation, EndConversation);
     }

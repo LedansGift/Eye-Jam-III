@@ -23,17 +23,11 @@ public class RitualSO : ScriptableObject
     [Range(-100, 100)]
     public int powerAdjust;
 
-    [Range(0, 1)]
-    public float powerMultiplierMaxFailure;
-
     [Range(-50, 50)]
     public int presenceAdjust;
 
     [Range(-50, 50)]
     public int threatAdjust;
-
-    [Range(1, 2)]
-    public float presenceThreatMultiplierMaxFailure;
 
     public RitualType ritualType;
     public bool apocalypticRitual;

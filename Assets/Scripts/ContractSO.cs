@@ -5,6 +5,11 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "Contract", menuName = "Contract", order = 0)]
 public class ContractSO : ScriptableObject
 {
+    public string contractName;
+
+    [TextArea]
+    public string contractDesc;
+
     [Range(-100, 100)]
     public int powerAdjust;
 

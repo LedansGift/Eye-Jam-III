@@ -143,13 +143,7 @@ public class AudioManager : MonoBehaviour
         return source;
     }
 
-    public static AudioSource PlaySFX(
-        AudioClip clip,
-        float volume,
-        float pitch,
-        Vector3 originPosition,
-        bool varyPitch = true
-    )
+    public static AudioSource PlaySFX(SFXObject sFX, Vector3 originPosition, bool varyPitch = true)
     {
         if (!Application.isPlaying)
         {
@@ -164,10 +158,10 @@ public class AudioManager : MonoBehaviour
         }
 
         return PlaySFXClip(
-            clip,
+            sFX.sfxClip,
             originPosition,
-            volume * PlayerOptions.GetSFXVolume(),
-            pitch * pitchVariance
+            sFX.volume * PlayerOptions.GetSFXVolume(),
+            sFX.pitch * pitchVariance
         );
     }
 

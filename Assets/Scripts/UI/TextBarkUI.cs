@@ -12,6 +12,9 @@ public class TextBarkUI : MonoBehaviour
     private Vector2 moveDirection;
 
     [SerializeField]
+    private RectTransform barkTransform;
+
+    [SerializeField]
     private TextMeshProUGUI barkTextMesh;
 
     [SerializeField]
@@ -56,8 +59,31 @@ public class TextBarkUI : MonoBehaviour
         }
     }
 
-    public void SpawnBark(string barkText, Color barkColour, Vector2 barkMoveDirection)
+    private void SetSize(TextBarkSize barkSize)
     {
+        if (barkSize == TextBarkSize.small)
+        {
+            barkTransform.sizeDelta = new Vector2(75f, 50f);
+        }
+        else if (barkSize == TextBarkSize.medium)
+        {
+            barkTransform.sizeDelta = new Vector2(200f, 100f);
+        }
+        else
+        {
+            barkTransform.sizeDelta = new Vector2(300f, 150f);
+        }
+    }
+
+    public void SpawnBark(
+        string barkText,
+        Color barkColour,
+        Vector2 barkMoveDirection,
+        TextBarkSize barkSize
+    )
+    {
+        SetSize(barkSize);
+
         barkTextMesh.text = barkText;
         barkTextMesh.color = barkColour;
         moveDirection = barkMoveDirection;

@@ -15,6 +15,9 @@ public class RitualMinigameManager : MonoBehaviour
     private CanvasGroupFader fader;
 
     [SerializeField]
+    private CanvasGroupFader redFlashFader;
+
+    [SerializeField]
     private RitualResultsUI resultsUI;
 
     [SerializeField]
@@ -24,6 +27,7 @@ public class RitualMinigameManager : MonoBehaviour
     {
         fader.SetCanvasGroupAlpha(0f);
         fader.ToggleBlockRaycasts(false);
+        redFlashFader.SetCanvasGroupAlpha(0f);
 
         BloodRitualManager.OnInitiateRitual += InitiateRitualSequence;
     }
@@ -53,9 +57,17 @@ public class RitualMinigameManager : MonoBehaviour
 
         activeMinigame = ritualMinigames[(int)ritual.ritualType];
 
-        activeMinigame.OnMinigameFinished += DisplayResults;
+        if (activeRitual.apocalypticRitual)
+        {
+            SaveManager.Instance.IncrementApocalypseCount();
+            DisplayResults(this, 1f);
+        }
+        else
+        {
+            activeMinigame.OnMinigameFinished += DisplayResults;
 
-        StartCoroutine(DelayedMinigameStart(activeMinigame));
+            StartCoroutine(DelayedMinigameStart(activeMinigame));
+        }
     }
 
     private IEnumerator DelayedMinigameStart(RitualMinigame ritualMinigame)
@@ -76,12 +88,18 @@ public class RitualMinigameManager : MonoBehaviour
             Mathf.RoundToInt(activeRitual.threatAdjust * ritualEffectiveness)
         );
 
-        resultsUI.ToggleFader(true);
         StartCoroutine(DelayedMinigameFinish(ritualEffectiveness));
     }
 
     private IEnumerator DelayedMinigameFinish(float ritualEffectiveness)
     {
+        redFlashFader.ToggleFade(true);
+        yield return new WaitForSeconds(2f);
+
+        redFlashFader.ToggleFade(false);
+
+        resultsUI.ToggleFader(true);
+
         yield return new WaitForSeconds(minigameEndDelay);
 
         FinishMinigame(ritualEffectiveness);

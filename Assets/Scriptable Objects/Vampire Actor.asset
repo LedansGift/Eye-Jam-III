@@ -16,7 +16,7 @@ MonoBehaviour:
   actorName: Vampire
   actorNameColour: {r: 0.4245283, g: 0, b: 0, a: 1}
   dialogueSprites:
-  - {fileID: 21300000, guid: 7af2e3f77315a9844a6eff59b29c847d, type: 3}
-  - {fileID: 21300000, guid: 7af2e3f77315a9844a6eff59b29c847d, type: 3}
-  - {fileID: 21300000, guid: 7af2e3f77315a9844a6eff59b29c847d, type: 3}
+  - {fileID: 21300000, guid: cc234bad5a952184ca827926ccca6b32, type: 3}
+  - {fileID: 21300000, guid: cc234bad5a952184ca827926ccca6b32, type: 3}
+  - {fileID: 21300000, guid: cc234bad5a952184ca827926ccca6b32, type: 3}
   dialogueNoises: {fileID: 8300000, guid: 860c98ba96656464a829c1cbe3c28c13, type: 3}

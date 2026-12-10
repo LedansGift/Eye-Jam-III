@@ -1,5 +1,7 @@
 using System;
+using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class DayManager : MonoBehaviour
 {
@@ -16,6 +18,7 @@ public class DayManager : MonoBehaviour
     private BloodWineSelectManager wineSelectManager;
 
     public static EventHandler<bool> OnToggleConfirmationUI;
+    public static EventHandler<bool> OnToggleLoadingScreenUI;
 
     private void Start()
     {
@@ -85,5 +88,27 @@ public class DayManager : MonoBehaviour
         OnToggleConfirmationUI?.Invoke(this, true);
     }
 
-    public void EndDay() { }
+    public void EndDay()
+    {
+        bool weekFailed = AttributeManager.Instance.EvaluateAttributeFailConditions();
+
+        OnToggleLoadingScreenUI?.Invoke(this, weekFailed);
+    }
+
+    private IEnumerator DelayedSceneLoad(int sceneNumber)
+    {
+        yield return new WaitForSeconds(3f);
+
+        SceneManager.LoadScene(sceneNumber);
+    }
+
+    public void LoadNextScene()
+    {
+        StartCoroutine(DelayedSceneLoad(SceneManager.GetActiveScene().buildIndex + 1));
+    }
+
+    public void RestartGame()
+    {
+        StartCoroutine(DelayedSceneLoad(0));
+    }
 }

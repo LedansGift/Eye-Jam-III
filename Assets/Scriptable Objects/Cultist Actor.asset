@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75f23018cb65966479301a8057a53d30, type: 3}
   m_Name: Cultist Actor
   m_EditorClassIdentifier: Assembly-CSharp::ActorSO
+  rightSideCharacter: 0
   actorName: Cultist
   actorNameColour: {r: 0.084905684, g: 0.084905684, b: 0.084905684, a: 1}
   dialogueSprites:
-  - {fileID: -4533480390274392076, guid: 757d177d44db6904d9334a9b719c06d2, type: 3}
-  - {fileID: -4533480390274392076, guid: 757d177d44db6904d9334a9b719c06d2, type: 3}
-  - {fileID: -4533480390274392076, guid: 757d177d44db6904d9334a9b719c06d2, type: 3}
+  - {fileID: 21300000, guid: 695bfafe6fe7cd4459f516d73ceab10d, type: 3}
+  - {fileID: 21300000, guid: 695bfafe6fe7cd4459f516d73ceab10d, type: 3}
+  - {fileID: 21300000, guid: 695bfafe6fe7cd4459f516d73ceab10d, type: 3}
   dialogueNoises: {fileID: 8300000, guid: d96a2cef153dca446ba13df205cba0cd, type: 3}

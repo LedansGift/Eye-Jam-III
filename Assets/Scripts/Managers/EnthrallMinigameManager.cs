@@ -25,6 +25,8 @@ public class EnthrallMinigameManager : MonoBehaviour
 
     public EventHandler<int> OnMinigameFinished;
 
+    public static EventHandler<bool> OnToggleCastleVisuals;
+
     public static EventHandler<bool> OnToggleMinigameUI;
     public static EventHandler<float> OnStartTimerUI;
     public static EventHandler<int> OnGainBloodUI;
@@ -77,6 +79,8 @@ public class EnthrallMinigameManager : MonoBehaviour
         minigameSpawners[(int)wineType].StartSpawner();
 
         CursorManager.SetEnthrallCursor(true);
+
+        OnToggleCastleVisuals?.Invoke(this, false);
     }
 
     public void EnthrallTarget()
@@ -110,6 +114,8 @@ public class EnthrallMinigameManager : MonoBehaviour
         ScreenDarkenerUI.ToggleDarkness(true);
 
         yield return new WaitForSeconds(5f);
+
+        OnToggleCastleVisuals?.Invoke(this, true);
 
         minigameBackgrounds[(int)activeMinigame].SetActive(false);
 
