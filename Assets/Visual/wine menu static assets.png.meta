@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 2d4e468c6f54af348af28f8256f4b414
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 19975268044098379
+    second: wine menu static assets_0
+  - first:
+      213: 6339190505227590040
+    second: wine menu static assets_1
+  - first:
+      213: 5409569582818620998
+    second: wine menu static assets_2
+  - first:
+      213: -6151828335196480949
+    second: wine menu static assets_3
+  - first:
+      213: 4334432920814647746
+    second: wine menu static assets_4
+  - first:
+      213: -7974514519486917641
+    second: wine menu static assets_5
+  - first:
+      213: 3778260238288853575
+    second: wine menu static assets_6
+  - first:
+      213: 7098934738870647996
+    second: wine menu static assets_7
+  - first:
+      213: -6796978083491661146
+    second: wine menu static assets_8
+  - first:
+      213: -8353472587066080373
+    second: wine menu static assets_9
+  - first:
+      213: -7223258919278920914
+    second: wine menu static assets_10
+  - first:
+      213: -652242967236416885
+    second: wine menu static assets_11
+  - first:
+      213: -2667178941115056444
+    second: wine menu static assets_12
+  - first:
+      213: -5152042473332942494
+    second: wine menu static assets_13
+  - first:
+      213: -2288196128119331092
+    second: wine menu static assets_14
+  - first:
+      213: -6396575762597661910
+    second: wine menu static assets_15
+  - first:
+      213: -8503876135742371645
+    second: wine menu static assets_16
+  - first:
+      213: -1075693387660639764
+    second: wine menu static assets_17
+  - first:
+      213: -5202517790844858957
+    second: wine menu static assets_18
+  - first:
+      213: 424343157117071007
+    second: wine menu static assets_19
+  - first:
+      213: -2567445187735661288
+    second: wine menu static assets_20
+  - first:
+      213: -5904786169155442468
+    second: wine menu static assets_21
+  - first:
+      213: -5425261764510169404
+    second: wine menu static assets_22
+  - first:
+      213: 7815788243623464032
+    second: wine menu static assets_23
+  - first:
+      213: -378103505422541943
+    second: wine menu static assets_24
+  - first:
+      213: -5745602059592646457
+    second: wine menu static assets_25
+  - first:
+      213: -2490594726566615438
+    second: wine menu static assets_26
+  - first:
+      213: -7477748719016661627
+    second: wine menu static assets_27
+  - first:
+      213: -143104577798167534
+    second: wine menu static assets_28
+  - first:
+      213: -5971724760066452060
+    second: wine menu static assets_29
+  - first:
+      213: -4565252234886932347
+    second: wine menu static assets_30
+  - first:
+      213: -2834700479692699841
+    second: wine menu static assets_31
+  - first:
+      213: -5252400527541442298
+    second: wine menu static assets_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wine menu static assets_0
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 633
+        width: 124
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bcf048667f64000800000000000000
+      internalID: 19975268044098379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_1
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 626
+        width: 124
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8999e939d2459f750800000000000000
+      internalID: 6339190505227590040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_2
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 631
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64679abdfd6a21b40800000000000000
+      internalID: 5409569582818620998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_3
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 631
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a5e6119b050aaa0800000000000000
+      internalID: -6151828335196480949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_4
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 624
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c97ae3d6cff62c30800000000000000
+      internalID: 4334432920814647746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_5
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 624
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f399c99b45d45190800000000000000
+      internalID: -7974514519486917641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_6
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 417
+        width: 260
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a903c2ba31f6430800000000000000
+      internalID: 3778260238288853575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_7
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 500
+        width: 178
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbcb012888b748260800000000000000
+      internalID: 7098934738870647996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_8
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 590
+        width: 79
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa3d5be1784ca1a0800000000000000
+      internalID: -6796978083491661146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_9
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 467
+        width: 78
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8386fec0f0821c80800000000000000
+      internalID: -8353472587066080373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_10
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 458
+        width: 78
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b35bb8844d1cb90800000000000000
+      internalID: -7223258919278920914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_11
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 498
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a60ae1a74c2f6f0800000000000000
+      internalID: -652242967236416885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_12
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 491
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce3f6662e64cfad0800000000000000
+      internalID: -2667178941115056444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_13
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 431
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269d34dcaa44088b0800000000000000
+      internalID: -5152042473332942494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_14
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 448
+        width: 53
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6e50faeb1be30e0800000000000000
+      internalID: -2288196128119331092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_15
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 315
+        width: 83
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a233e730c3cca37a0800000000000000
+      internalID: -6396575762597661910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_16
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 321
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c88723c5b92cf980800000000000000
+      internalID: -8503876135742371645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_17
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 393
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1404d209e5211f0800000000000000
+      internalID: -1075693387660639764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_18
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 346
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bdca0322a1fcc7b0800000000000000
+      internalID: -5202517790844858957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_19
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 346
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ea4d66ad193e500800000000000000
+      internalID: 424343157117071007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_20
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 284
+        width: 69
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815dab4643a9e5cd0800000000000000
+      internalID: -2567445187735661288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_21
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 296
+        width: 48
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8a9d8934cfd0ea0800000000000000
+      internalID: -5904786169155442468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_22
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 291
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6ccd06b2995b4b0800000000000000
+      internalID: -5425261764510169404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_23
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 180
+        width: 79
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cc9dc6ff1477c60800000000000000
+      internalID: 7815788243623464032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_24
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 213
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b95f67dd4b0caf0800000000000000
+      internalID: -378103505422541943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_25
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 248
+        width: 50
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c04a394e558340b0800000000000000
+      internalID: -5745602059592646457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_26
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 253
+        width: 54
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276298bba41af6dd0800000000000000
+      internalID: -2490594726566615438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_27
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 246
+        width: 54
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d216ba823b93890800000000000000
+      internalID: -7477748719016661627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_28
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 241
+        width: 50
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214ab9a0527930ef0800000000000000
+      internalID: -143104577798167534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_29
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 202
+        width: 138
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a595d368fb202da0800000000000000
+      internalID: -5971724760066452060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_30
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 137
+        width: 120
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5889185b747f4a0c0800000000000000
+      internalID: -4565252234886932347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_31
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 130
+        width: 120
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37894fbeee19a8d0800000000000000
+      internalID: -2834700479692699841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wine menu static assets_32
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 92
+        width: 107
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60961d17c89bb17b0800000000000000
+      internalID: -5252400527541442298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wine menu static assets_0: 19975268044098379
+      wine menu static assets_1: 6339190505227590040
+      wine menu static assets_10: -7223258919278920914
+      wine menu static assets_11: -652242967236416885
+      wine menu static assets_12: -2667178941115056444
+      wine menu static assets_13: -5152042473332942494
+      wine menu static assets_14: -2288196128119331092
+      wine menu static assets_15: -6396575762597661910
+      wine menu static assets_16: -8503876135742371645
+      wine menu static assets_17: -1075693387660639764
+      wine menu static assets_18: -5202517790844858957
+      wine menu static assets_19: 424343157117071007
+      wine menu static assets_2: 5409569582818620998
+      wine menu static assets_20: -2567445187735661288
+      wine menu static assets_21: -5904786169155442468
+      wine menu static assets_22: -5425261764510169404
+      wine menu static assets_23: 7815788243623464032
+      wine menu static assets_24: -378103505422541943
+      wine menu static assets_25: -5745602059592646457
+      wine menu static assets_26: -2490594726566615438
+      wine menu static assets_27: -7477748719016661627
+      wine menu static assets_28: -143104577798167534
+      wine menu static assets_29: -5971724760066452060
+      wine menu static assets_3: -6151828335196480949
+      wine menu static assets_30: -4565252234886932347
+      wine menu static assets_31: -2834700479692699841
+      wine menu static assets_32: -5252400527541442298
+      wine menu static assets_4: 4334432920814647746
+      wine menu static assets_5: -7974514519486917641
+      wine menu static assets_6: 3778260238288853575
+      wine menu static assets_7: 7098934738870647996
+      wine menu static assets_8: -6796978083491661146
+      wine menu static assets_9: -8353472587066080373
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

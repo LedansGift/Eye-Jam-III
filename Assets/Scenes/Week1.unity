@@ -155,10 +155,6 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2283041355148151767, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
-      propertyPath: m_Alpha
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 2771212418246724205, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: contractSO
       value: 
@@ -279,6 +275,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3381969507405427916, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3518588634316055091, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -291,33 +291,29 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3775907244078376595, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3775907244078376595, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3775907244078376595, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3955352681656423692, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: contractSO
       value: 
       objectReference: {fileID: 11400000, guid: 24ee10fa1fee2e14b9dfae378668e15b, type: 2}
-    - target: {fileID: 4209856043226520203, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -8924625072972500431, guid: 92be74cd6b9d222439116a0953fc717a, type: 3}
-    - target: {fileID: 4209856043226520203, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
-      propertyPath: m_Color.a
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4209856043226520203, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4209856043226520203, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4209856043226520203, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
-      propertyPath: m_Color.r
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 4288067879475339790, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_FillAmount
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4458721587161055100, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
+      propertyPath: m_text
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4632446942100727221, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.x
@@ -378,11 +374,11 @@ PrefabInstance:
     - target: {fileID: 6660386991460089815, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: 'rituals.Array.data[4]'
       value: 
-      objectReference: {fileID: 11400000, guid: cb592c0a6db99974b8d947f196edb5c4, type: 2}
+      objectReference: {fileID: 11400000, guid: 806d1473b57b5ac4e8537b83bbb1fef3, type: 2}
     - target: {fileID: 6660386991460089815, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: 'rituals.Array.data[5]'
       value: 
-      objectReference: {fileID: 11400000, guid: 589b79c7b5efed64e9a6a4a5cc084b43, type: 2}
+      objectReference: {fileID: 11400000, guid: b5d6fa65a487d56418ba555bab8bc8df, type: 2}
     - target: {fileID: 6781612427717757764, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -406,6 +402,10 @@ PrefabInstance:
     - target: {fileID: 7629988017080799715, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8390051356940991670, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
+      propertyPath: m_text
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8399123288077611526, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.x
@@ -428,6 +428,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
+--- !u!114 &4105968 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7173970660474743723, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
+  m_PrefabInstance: {fileID: 4105967}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f24a79d7ba831b642adadabda8204229, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialPopupUI
 --- !u!1001 &62706327
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -440,13 +451,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: ENVIRONMENT
       objectReference: {fileID: 0}
-    - target: {fileID: 2344451044172652166, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -8
-      objectReference: {fileID: 0}
-    - target: {fileID: 2446798981383022620, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 8
+    - target: {fileID: 410940215807722206, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: tutorialPopup
+      value: 
+      objectReference: {fileID: 4105968}
+    - target: {fileID: 5941700591931291854, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: overrideDayChecks
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8217716026045418036, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -501,6 +512,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 994996619006169701, guid: 903aff5d8eceb4d4692b43832cbbd773, type: 3}
+      propertyPath: gameStartBloodAdd
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1057716256004028037, guid: 903aff5d8eceb4d4692b43832cbbd773, type: 3}
       propertyPath: m_Name
       value: MANAGERS

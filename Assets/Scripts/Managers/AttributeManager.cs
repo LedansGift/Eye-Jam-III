@@ -9,9 +9,9 @@ public class AttributeManager : MonoBehaviour
 
     private const int POWER_MAX = 300;
     private const int PRESENCE_MAX = 100;
-    private const int PRESENCE_DANGER_THRESHOLD = 85;
+    private const int PRESENCE_DANGER_THRESHOLD = 75;
     private const int THREAT_MAX = 100;
-    private const int THREAT_DANGER_THRESHOLD = 85;
+    private const int THREAT_DANGER_THRESHOLD = 75;
 
     public static AttributeManager Instance { get; private set; }
 
@@ -54,6 +54,8 @@ public class AttributeManager : MonoBehaviour
     private void SetPower(int newPower)
     {
         powerValue = Mathf.Clamp(newPower, 0, POWER_MAX);
+
+        //Debug.Log("Set Power: " + newPower);
 
         OnNewPowerValue?.Invoke(this, (float)powerValue / POWER_MAX);
     }

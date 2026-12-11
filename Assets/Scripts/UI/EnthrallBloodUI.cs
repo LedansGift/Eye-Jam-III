@@ -2,7 +2,10 @@ using UnityEngine;
 
 public class EnthrallBloodUI : BloodUI
 {
-    protected override void Awake() { }
+    protected override void Awake()
+    {
+        MAX_BLOOD = 75;
+    }
 
     protected override void OnDisable() { }
 

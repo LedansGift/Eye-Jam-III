@@ -165,6 +165,13 @@ public class RitualMinigamePrecision : RitualMinigame
         moveBar = true;
     }
 
+    protected override void DelayedStart()
+    {
+        base.DelayedStart();
+
+        SaveManager.Instance.SetPrecisionMinigamePlayed();
+    }
+
     protected override void ProcessInput()
     {
         base.ProcessInput();
@@ -198,5 +205,10 @@ public class RitualMinigamePrecision : RitualMinigame
         yield return new WaitForSeconds(2f);
 
         FinishMinigame();
+    }
+
+    protected override bool HasTutorialPlayed()
+    {
+        return SaveManager.Instance.GetPrecisionMinigamePlayed();
     }
 }

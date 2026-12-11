@@ -4,6 +4,7 @@ using UnityEngine;
 public class PlayerInteractor : MonoBehaviour
 {
     private bool interactorBusy = false;
+    private bool gamePaused = false;
 
     public static PlayerInteractor Instance { get; private set; }
 
@@ -27,12 +28,17 @@ public class PlayerInteractor : MonoBehaviour
 
     public bool GetIsInteractorBusy()
     {
-        return interactorBusy;
+        return interactorBusy || gamePaused;
     }
 
     public void SetInteractorBusy(bool isBusy)
     {
         interactorBusy = isBusy;
+    }
+
+    public void SetGamePaused(bool paused)
+    {
+        gamePaused = paused;
     }
 
     private IEnumerator DelayedUnbusy()

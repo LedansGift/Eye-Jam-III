@@ -8,6 +8,7 @@ public class BloodManager : MonoBehaviour
 
     private int currentBlood;
     private const int GAME_START_BLOOD = 100;
+    private const int NEW_WEEK_BLOOD_BUDGET = 100;
 
     public static BloodManager Instance { get; private set; }
     public static EventHandler<int> OnNewBloodAmount;
@@ -33,7 +34,7 @@ public class BloodManager : MonoBehaviour
         }
         else
         {
-            SetNewBloodAmount(SaveManager.Instance.GetBloodAmount());
+            SetNewBloodAmount(SaveManager.Instance.GetBloodAmount() + NEW_WEEK_BLOOD_BUDGET);
         }
     }
 

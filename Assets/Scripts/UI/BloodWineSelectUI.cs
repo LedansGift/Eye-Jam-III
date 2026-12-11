@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -13,15 +14,26 @@ public class BloodWineSelectUI : MonoBehaviour
     private Button confirmButton;
 
     [SerializeField]
-    private Transform selectionGraphic;
+    private TextMeshProUGUI bloodText;
 
     [SerializeField]
-    private Transform[] selectionGraphicPositions;
+    private TextMeshProUGUI presenceText;
+
+    [SerializeField]
+    private TextMeshProUGUI threatText;
+
+    [SerializeField]
+    private GameObject detailBox;
+
+    [SerializeField]
+    private GameObject[] selectionGraphics;
 
     private void Awake()
     {
         selectFader.SetCanvasGroupAlpha(0f);
         selectFader.ToggleBlockRaycasts(false);
+
+        ResetSelectionGraphics();
 
         BloodWineSelectManager.OnToggleSelectUI += ToggleUI;
     }
@@ -31,13 +43,48 @@ public class BloodWineSelectUI : MonoBehaviour
         BloodWineSelectManager.OnToggleSelectUI -= ToggleUI;
     }
 
+    private void ResetSelectionGraphics()
+    {
+        foreach (GameObject selection in selectionGraphics)
+        {
+            selection.SetActive(false);
+        }
+    }
+
+    private void UpdateDetailBox()
+    {
+        if (activeSelection > 1)
+        {
+            bloodText.text = "High";
+            presenceText.text = "+20%";
+            threatText.text = "+20%";
+        }
+        else if (activeSelection > 0)
+        {
+            bloodText.text = "Fair";
+            presenceText.text = "+10%";
+            threatText.text = "+10%";
+        }
+        else
+        {
+            bloodText.text = "Low";
+            presenceText.text = "+0%";
+            threatText.text = "+0%";
+        }
+    }
+
     public void SelectWineType(int wineType)
     {
         confirmButton.interactable = true;
         activeSelection = wineType;
 
-        selectionGraphic.position = selectionGraphicPositions[wineType].position;
-        selectionGraphic.gameObject.SetActive(true);
+        UpdateDetailBox();
+
+        detailBox.SetActive(true);
+
+        ResetSelectionGraphics();
+
+        selectionGraphics[wineType].SetActive(true);
     }
 
     public void ConfirmSelection()
@@ -81,6 +128,11 @@ public class BloodWineSelectUI : MonoBehaviour
         confirmButton.interactable = false;
         activeSelection = -1;
 
-        selectionGraphic.gameObject.SetActive(false);
+        if (!toggle)
+        {
+            detailBox.SetActive(false);
+        }
+
+        ResetSelectionGraphics();
     }
 }

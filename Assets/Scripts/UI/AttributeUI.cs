@@ -12,7 +12,7 @@ public class AttributeUI : MonoBehaviour
     [SerializeField]
     private Slider threatSlider;
 
-    void Start()
+    void Awake()
     {
         powerSlider.value = 0f;
         presenceSlider.value = 0f;

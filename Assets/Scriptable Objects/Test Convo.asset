@@ -13,4 +13,6 @@ MonoBehaviour:
   m_Name: Test Convo
   m_EditorClassIdentifier: Assembly-CSharp::ConversationSO
   conversationNodes:
+  - {fileID: 11400000, guid: 63a52246b7c6d434bbb30da57b055d21, type: 2}
   - {fileID: 11400000, guid: 10514d37857c66f4684299a86b71cdf0, type: 2}
+  - {fileID: 11400000, guid: f863939368f31ce49abeb22c00dfcf87, type: 2}

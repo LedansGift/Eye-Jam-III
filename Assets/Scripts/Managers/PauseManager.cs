@@ -84,6 +84,11 @@ public class PauseManager : MonoBehaviour
 
         pauseActive = !pauseActive;
 
+        if (PlayerInteractor.Instance)
+        {
+            PlayerInteractor.Instance.SetGamePaused(pauseActive);
+        }
+
         pauseMenuFader.ToggleFade(pauseActive);
         pauseMenuFader.ToggleBlockRaycasts(pauseActive);
 

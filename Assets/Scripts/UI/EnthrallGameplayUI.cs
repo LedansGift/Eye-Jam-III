@@ -6,19 +6,13 @@ public class EnthrallGameplayUI : MonoBehaviour
 {
     private bool timerStart = false;
 
-    private float timer = 30f;
+    private float timer = 40f;
 
     [SerializeField]
     private TextMeshProUGUI timerText;
 
     [SerializeField]
     private EnthrallBloodUI bloodUI;
-
-    // [SerializeField]
-    // private TextMeshProUGUI bloodText;
-
-    // [SerializeField]
-    // private TextMeshProUGUI bloodTextOverlay;
 
     [SerializeField]
     private CanvasGroupFader uiFader;

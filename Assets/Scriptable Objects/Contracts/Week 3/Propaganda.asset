@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 610e2182177be4744925a9a02c989177, type: 3}
+  m_Name: Propaganda
+  m_EditorClassIdentifier: Assembly-CSharp::ContractSO
+  contractName: Propaganda
+  contractDesc: "By decree, town criers will inform the populace of The Mistress\u2019s
+    positive qualities and less-than-intimidating level of power.\r\n\r\nNaturally,
+    the identity of The Mistress will be obfuscated."
+  powerAdjust: 0
+  presenceAdjust: 25
+  threatAdjust: -25
+  soulContract: 0

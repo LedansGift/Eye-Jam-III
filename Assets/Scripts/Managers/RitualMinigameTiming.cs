@@ -69,11 +69,21 @@ public class RitualMinigameTiming : RitualMinigame
         }
     }
 
+    protected override void DelayedStart()
+    {
+        base.DelayedStart();
+
+        SaveManager.Instance.SetTimingMinigamePlayed();
+    }
+
     public override void StartMinigame()
     {
         base.StartMinigame();
 
         timesAttacked = 0;
+
+        daggerAttack = false;
+        daggerCooldown = false;
 
         ritualDaggerTransform.position = leftMaxDistance.position;
         movementTarget = rightMaxDistance;
@@ -143,5 +153,10 @@ public class RitualMinigameTiming : RitualMinigame
             FinishMinigame();
             //Finish Minigame
         }
+    }
+
+    protected override bool HasTutorialPlayed()
+    {
+        return SaveManager.Instance.GetTimingMinigamePlayed();
     }
 }

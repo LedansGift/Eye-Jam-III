@@ -49,6 +49,15 @@ public class RitualMinigameAbundance : RitualMinigame
         }
     }
 
+    protected override void DelayedStart()
+    {
+        base.DelayedStart();
+
+        SaveManager.Instance.SetAbundanceMinigamePlayed();
+
+        StartCoroutine(MinigameIntroPlay());
+    }
+
     public override void StartMinigame()
     {
         base.StartMinigame();
@@ -59,6 +68,11 @@ public class RitualMinigameAbundance : RitualMinigame
         minigameTimer = 0f;
 
         rotatingElement.eulerAngles = new Vector3();
+
+        if (isTutorialActive)
+        {
+            return;
+        }
 
         StartCoroutine(MinigameIntroPlay());
     }
@@ -107,7 +121,7 @@ public class RitualMinigameAbundance : RitualMinigame
     {
         rotationStarted = false;
 
-        ritualEffectiveness = Mathf.Clamp01(correctHitCounter / maxCorrectHits);
+        ritualEffectiveness = Mathf.Clamp01((float)correctHitCounter / maxCorrectHits);
 
         yield return new WaitForSeconds(2f);
 
@@ -119,5 +133,10 @@ public class RitualMinigameAbundance : RitualMinigame
         yield return new WaitForSeconds(introTime);
 
         rotationStarted = true;
+    }
+
+    protected override bool HasTutorialPlayed()
+    {
+        return SaveManager.Instance.GetAbundanceMinigamePlayed();
     }
 }

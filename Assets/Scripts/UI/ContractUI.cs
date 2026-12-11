@@ -24,7 +24,10 @@ public class ContractUI : MonoBehaviour
     private Button burnButton;
 
     [SerializeField]
-    private AudioClip burnSFX;
+    private SFXObject papersSFX;
+
+    [SerializeField]
+    private SFXObject burnSFX;
 
     [SerializeField]
     private ParticleSystem burnFX;
@@ -137,6 +140,8 @@ public class ContractUI : MonoBehaviour
 
         uiFader.ToggleFade(toggle);
         uiFader.ToggleBlockRaycasts(toggle);
+
+        AudioManager.PlaySFX(papersSFX, Camera.main.transform.position);
 
         SetButtonInteractability(toggle);
     }

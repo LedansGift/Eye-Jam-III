@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 610e2182177be4744925a9a02c989177, type: 3}
+  m_Name: Ambassador
+  m_EditorClassIdentifier: Assembly-CSharp::ContractSO
+  contractName: Ambassador
+  contractDesc: "Directly, a pliable ambassador will be installed to a nearby civilised
+    hub. \n\nThe puppet shall extol the virtues of the grand estate, quashing ill
+    rumours and insinuating the presence of a noble and kind-hearted mistress, that
+    shall bring about a great change to the region\u2019s landscape."
+  powerAdjust: -15
+  presenceAdjust: 20
+  threatAdjust: -30
+  soulContract: 0

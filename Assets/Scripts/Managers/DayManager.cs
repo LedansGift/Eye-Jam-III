@@ -6,6 +6,9 @@ using UnityEngine.SceneManagement;
 public class DayManager : MonoBehaviour
 {
     [SerializeField]
+    private bool overrideDayChecks = false;
+
+    [SerializeField]
     private EnvironmentInteractable dayEndInteract;
 
     [SerializeField]
@@ -32,6 +35,11 @@ public class DayManager : MonoBehaviour
 
     private bool IsDayCompletable()
     {
+        if (overrideDayChecks)
+        {
+            return true;
+        }
+
         if (!interactManager.AreRequiredConversationsFinished())
         {
             TextBarkManager.SpawnBark(

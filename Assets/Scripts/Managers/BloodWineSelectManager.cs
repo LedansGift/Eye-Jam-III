@@ -13,7 +13,7 @@ public class BloodWineSelectManager : MonoBehaviour
 {
     private bool wineHarvested = false;
     private int fairThreatIncrease = 10;
-    private int richThreatIncrease = 25;
+    private int richThreatIncrease = 20;
 
     private float minigameStartDelay = 4f;
 
@@ -45,6 +45,12 @@ public class BloodWineSelectManager : MonoBehaviour
         if (wineHarvested)
         {
             //Popup bark for wine has been harvested this week already
+            TextBarkManager.SpawnBark(
+                wineInteract.transform.position,
+                Vector2.zero,
+                "Wine has already been harvested this week",
+                Color.crimson
+            );
             return;
         }
 
@@ -86,10 +92,12 @@ public class BloodWineSelectManager : MonoBehaviour
 
         if (activeMinigameType == WineType.fair)
         {
+            AttributeManager.Instance.UpdatePresenceValue(fairThreatIncrease);
             AttributeManager.Instance.UpdateThreatValue(fairThreatIncrease);
         }
         else if (activeMinigameType == WineType.rich)
         {
+            AttributeManager.Instance.UpdatePresenceValue(richThreatIncrease);
             AttributeManager.Instance.UpdateThreatValue(richThreatIncrease);
         }
 

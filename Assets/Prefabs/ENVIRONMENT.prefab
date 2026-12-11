@@ -1150,6 +1150,7 @@ MonoBehaviour:
   - {fileID: 3633241165533866591}
   - {fileID: 4941131778053790417}
   - {fileID: 2092216662169569408}
+  tutorialPopup: {fileID: 0}
 --- !u!1 &7234969610893645323
 GameObject:
   m_ObjectHideFlags: 0
@@ -2819,7 +2820,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5154657777860096976, guid: b12d8e31bf7ced348af86fac3814df3d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5154657777860096976, guid: b12d8e31bf7ced348af86fac3814df3d, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2969,7 +2970,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5154657777860096976, guid: b12d8e31bf7ced348af86fac3814df3d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -9
+      value: -8
       objectReference: {fileID: 0}
     - target: {fileID: 5154657777860096976, guid: b12d8e31bf7ced348af86fac3814df3d, type: 3}
       propertyPath: m_LocalPosition.y

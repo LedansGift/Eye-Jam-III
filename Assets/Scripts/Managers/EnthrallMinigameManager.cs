@@ -10,9 +10,9 @@ public class EnthrallMinigameManager : MonoBehaviour
 
     private int BLOOD_PER_ENTHRALL_POOR = 5;
     private int BLOOD_PER_ENTHRALL_FAIR = 10;
-    private int BLOOD_PER_ENTHRALL_RICH = 20;
+    private int BLOOD_PER_ENTHRALL_RICH = 15;
 
-    private float minigameDuration = 30f;
+    private float minigameDuration = 40f;
     private float minigameTimer = 0f;
 
     private WineType activeMinigame;
@@ -22,6 +22,9 @@ public class EnthrallMinigameManager : MonoBehaviour
 
     [SerializeField]
     private EnthrallMinigameSpawner[] minigameSpawners;
+
+    [SerializeField]
+    protected TutorialPopupUI tutorialPopup;
 
     public EventHandler<int> OnMinigameFinished;
 
@@ -73,14 +76,26 @@ public class EnthrallMinigameManager : MonoBehaviour
         minigameBackgrounds[(int)wineType].SetActive(true);
 
         OnToggleMinigameUI?.Invoke(this, true);
+        OnToggleCastleVisuals?.Invoke(this, false);
 
+        if (SaveManager.Instance.GetEnthrallMinigamePlayed() && tutorialPopup)
+        {
+            EnthrallStart();
+        }
+        else
+        {
+            tutorialPopup.OpenTutorial(EnthrallStart);
+            SaveManager.Instance.SetEnthrallMinigamePlayed();
+        }
+    }
+
+    private void EnthrallStart()
+    {
         minigameActive = true;
         OnStartTimerUI?.Invoke(this, minigameDuration);
-        minigameSpawners[(int)wineType].StartSpawner();
+        minigameSpawners[(int)activeMinigame].StartSpawner();
 
         CursorManager.SetEnthrallCursor(true);
-
-        OnToggleCastleVisuals?.Invoke(this, false);
     }
 
     public void EnthrallTarget()

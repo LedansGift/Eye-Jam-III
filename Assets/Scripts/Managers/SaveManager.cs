@@ -4,6 +4,11 @@ public class SaveManager : MonoBehaviour
 {
     public static SaveManager Instance { get; private set; }
 
+    private bool timingMinigamePlayed = false;
+    private bool precisionMinigamePlayed = false;
+    private bool abundanceMinigamePlayed = false;
+    private bool enthrallMinigamePlayed = false;
+
     private int bloodAmount = 0;
 
     private int power = 0;
@@ -21,6 +26,8 @@ public class SaveManager : MonoBehaviour
             Destroy(gameObject);
             return;
         }
+
+        Debug.Log("New Instance Set");
         Instance = this;
 
         transform.SetParent(null);
@@ -30,12 +37,37 @@ public class SaveManager : MonoBehaviour
 
     public void ResetSave()
     {
+        timingMinigamePlayed = false;
+        precisionMinigamePlayed = false;
+        abundanceMinigamePlayed = false;
+        enthrallMinigamePlayed = false;
+
         bloodAmount = 0;
         power = 0;
         presence = 0;
         threat = 0;
         apocalypseCount = 0;
         soulCompromised = 0;
+    }
+
+    public bool GetTimingMinigamePlayed()
+    {
+        return timingMinigamePlayed;
+    }
+
+    public bool GetPrecisionMinigamePlayed()
+    {
+        return precisionMinigamePlayed;
+    }
+
+    public bool GetAbundanceMinigamePlayed()
+    {
+        return abundanceMinigamePlayed;
+    }
+
+    public bool GetEnthrallMinigamePlayed()
+    {
+        return enthrallMinigamePlayed;
     }
 
     public int GetBloodAmount()
@@ -66,6 +98,26 @@ public class SaveManager : MonoBehaviour
     public int GetSoulCompromised()
     {
         return soulCompromised;
+    }
+
+    public void SetTimingMinigamePlayed()
+    {
+        timingMinigamePlayed = true;
+    }
+
+    public void SetPrecisionMinigamePlayed()
+    {
+        precisionMinigamePlayed = true;
+    }
+
+    public void SetAbundanceMinigamePlayed()
+    {
+        abundanceMinigamePlayed = true;
+    }
+
+    public void SetEnthrallMinigamePlayed()
+    {
+        enthrallMinigamePlayed = true;
     }
 
     public void SetBloodAmount(int bloodAmount)

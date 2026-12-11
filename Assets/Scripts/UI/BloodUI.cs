@@ -7,7 +7,7 @@ public class BloodUI : MonoBehaviour
     protected int targetBloodAmount = 0;
     protected int displayedBloodAmount = 0;
 
-    private int MAX_BLOOD = 250;
+    protected int MAX_BLOOD = 250;
 
     private float numberUpdateTimer = 0f;
     private float bloodSliderAdjustSpeed = 0.2f;
@@ -29,12 +29,10 @@ public class BloodUI : MonoBehaviour
     protected virtual void Awake()
     {
         BloodManager.OnNewBloodAmount += UpdateBloodNumber;
-    }
-
-    private void Start()
-    {
         SetDisplayBlood(displayedBloodAmount);
     }
+
+    //private void Start() { }
 
     protected virtual void OnDisable()
     {

@@ -4,6 +4,7 @@ using UnityEngine;
 public abstract class RitualMinigame : MonoBehaviour
 {
     protected bool isMinigameActive = false;
+    protected bool isTutorialActive = false;
     protected float ritualEffectiveness = 0f;
 
     protected const float RITUAL_EFFECTIVENESS_MIN = 0.5f;
@@ -11,6 +12,9 @@ public abstract class RitualMinigame : MonoBehaviour
 
     [SerializeField]
     protected CanvasGroupFader minigameFader;
+
+    [SerializeField]
+    protected TutorialPopupUI tutorialPopup;
 
     public EventHandler<float> OnMinigameFinished;
 
@@ -27,6 +31,8 @@ public abstract class RitualMinigame : MonoBehaviour
 
         StopAllCoroutines();
     }
+
+    protected abstract bool HasTutorialPlayed();
 
     protected virtual float DetermineRitualEffectiveness(float ritualEffectiveness)
     {
@@ -58,6 +64,20 @@ public abstract class RitualMinigame : MonoBehaviour
 
         ritualEffectiveness = 0f;
 
+        if (HasTutorialPlayed())
+        {
+            isMinigameActive = true;
+            isTutorialActive = false;
+        }
+        else
+        {
+            isTutorialActive = true;
+            tutorialPopup.OpenTutorial(DelayedStart);
+        }
+    }
+
+    protected virtual void DelayedStart()
+    {
         isMinigameActive = true;
     }
 
@@ -66,6 +86,7 @@ public abstract class RitualMinigame : MonoBehaviour
     protected virtual void FinishMinigame()
     {
         isMinigameActive = false;
+        isTutorialActive = false;
 
         minigameFader.ToggleFade(false);
         minigameFader.ToggleBlockRaycasts(false);
