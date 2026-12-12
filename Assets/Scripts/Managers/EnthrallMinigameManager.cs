@@ -8,11 +8,11 @@ public class EnthrallMinigameManager : MonoBehaviour
 
     private int bloodHarvested = 0;
 
-    private int BLOOD_PER_ENTHRALL_POOR = 5;
-    private int BLOOD_PER_ENTHRALL_FAIR = 10;
-    private int BLOOD_PER_ENTHRALL_RICH = 15;
+    private int BLOOD_PER_ENTHRALL_POOR = 4;
+    private int BLOOD_PER_ENTHRALL_FAIR = 7;
+    private int BLOOD_PER_ENTHRALL_RICH = 10;
 
-    private float minigameDuration = 40f;
+    private float minigameDuration = 30f;
     private float minigameTimer = 0f;
 
     private WineType activeMinigame;

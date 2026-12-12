@@ -19,15 +19,18 @@ public class EnthrallBloodUI : BloodUI
 
         Color textColour = Color.softGreen;
 
+        string textPre = "+";
+
         if (bloodChange < 0)
         {
             textColour = Color.crimson;
+            textPre = "";
         }
 
         TextBarkManager.SpawnBark(
             barkSpawnPoint.position,
             Vector2.down,
-            bloodChange.ToString(),
+            textPre + bloodChange.ToString(),
             textColour,
             TextBarkSize.small
         );

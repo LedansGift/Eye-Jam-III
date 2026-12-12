@@ -77,7 +77,7 @@ public class CinematicManager : MonoBehaviour
 
             if (musicChange.newMusicTrack)
             {
-                audioManager.ChangeMusicTrack(musicChange.newMusicTrack);
+                audioManager.ChangeMusicTrack(musicChange.newMusicTrack, musicChange.trackVolume);
             }
             else
             {

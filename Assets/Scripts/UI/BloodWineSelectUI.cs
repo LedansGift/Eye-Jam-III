@@ -33,6 +33,8 @@ public class BloodWineSelectUI : MonoBehaviour
         selectFader.SetCanvasGroupAlpha(0f);
         selectFader.ToggleBlockRaycasts(false);
 
+        detailBox.SetActive(false);
+
         ResetSelectionGraphics();
 
         BloodWineSelectManager.OnToggleSelectUI += ToggleUI;

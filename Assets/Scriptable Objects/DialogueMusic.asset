@@ -13,3 +13,4 @@ MonoBehaviour:
   m_Name: DialogueMusic
   m_EditorClassIdentifier: Assembly-CSharp::ChangeMusicSO
   newMusicTrack: {fileID: 8300000, guid: 19ece255f5d347640b037f7652c228bc, type: 3}
+  trackVolume: 1

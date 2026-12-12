@@ -6,10 +6,13 @@ public class EnthrallGameplayUI : MonoBehaviour
 {
     private bool timerStart = false;
 
-    private float timer = 40f;
+    private float timer = 30f;
 
     [SerializeField]
     private TextMeshProUGUI timerText;
+
+    [SerializeField]
+    private TextMeshProUGUI timerTextOverlay;
 
     [SerializeField]
     private EnthrallBloodUI bloodUI;
@@ -43,6 +46,7 @@ public class EnthrallGameplayUI : MonoBehaviour
         timer -= Time.deltaTime;
 
         timerText.text = timer.ToString("0");
+        timerTextOverlay.text = timer.ToString("0");
 
         if (timer <= 0f)
         {

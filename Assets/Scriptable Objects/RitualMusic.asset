@@ -9,9 +9,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6da3509c313889d4d8a193ef5e6c84d3, type: 3}
-  m_Name: Whoosh
-  m_EditorClassIdentifier: Assembly-CSharp::SFXObject
-  sfxClip: {fileID: 8300000, guid: 737a9ecfafab78c4ca00eb60a816424b, type: 3}
-  volume: 1
-  pitch: 1
+  m_Script: {fileID: 11500000, guid: f7efdf385ad015e4b9182ca0dfc4cf26, type: 3}
+  m_Name: RitualMusic
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeMusicSO
+  newMusicTrack: {fileID: 8300000, guid: f5701dd3e7cab2f44bcc097bc44e282c, type: 3}
+  trackVolume: 0.4

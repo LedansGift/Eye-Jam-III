@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Papers Rustle
   m_EditorClassIdentifier: Assembly-CSharp::SFXObject
   sfxClip: {fileID: 8300000, guid: a6a5679af363fc14caaa073b1460b521, type: 3}
-  volume: 0.5
+  volume: 1
   pitch: 1

@@ -48,6 +48,9 @@ public class RitualMinigamePrecision : RitualMinigame
     [SerializeField]
     private RectTransform bottomMaxDistanceBar;
 
+    [SerializeField]
+    private Animator minigameAnimator;
+
     void Update()
     {
         if (!isMinigameActive || !moveBar)
@@ -131,7 +134,11 @@ public class RitualMinigamePrecision : RitualMinigame
         )
         {
             correctZoneTime += Time.deltaTime;
-            Debug.Log("Correct Zone Time: " + correctZoneTime);
+            minigameAnimator.SetBool("active", true);
+        }
+        else
+        {
+            minigameAnimator.SetBool("active", false);
         }
 
         // Debug.Log(
@@ -163,6 +170,8 @@ public class RitualMinigamePrecision : RitualMinigame
         inputHeld = false;
 
         moveBar = true;
+
+        minigameAnimator.SetBool("active", false);
     }
 
     protected override void DelayedStart()
@@ -201,6 +210,8 @@ public class RitualMinigamePrecision : RitualMinigame
         moveBar = false;
 
         ritualEffectiveness = correctZoneTime / maxCorrectZoneTime;
+
+        minigameAnimator.SetBool("active", false);
 
         yield return new WaitForSeconds(2f);
 

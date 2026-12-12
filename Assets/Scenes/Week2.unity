@@ -143,6 +143,10 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 1272556840}
+    - target: {fileID: 1504216513059382325, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
+      propertyPath: m_Alpha
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1662486202512055603, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -471,6 +475,14 @@ PrefabInstance:
       propertyPath: tutorialPopup
       value: 
       objectReference: {fileID: 4105968}
+    - target: {fileID: 3584865146314981925, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: availableConversations.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3584865146314981925, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: 'availableConversations.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 10c8cc00573d72f498c880b8d47082ac, type: 2}
     - target: {fileID: 8217716026045418036, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

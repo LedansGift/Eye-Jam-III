@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6da3509c313889d4d8a193ef5e6c84d3, type: 3}
-  m_Name: Click SFX
+  m_Name: Page Turn
   m_EditorClassIdentifier: Assembly-CSharp::SFXObject
-  sfxClip: {fileID: 8300000, guid: d96a2cef153dca446ba13df205cba0cd, type: 3}
-  volume: 0.5
-  pitch: 1
+  sfxClip: {fileID: 8300000, guid: 91bac8e73f8fa694488890501305ddc8, type: 3}
+  volume: 0.75
+  pitch: 1.5

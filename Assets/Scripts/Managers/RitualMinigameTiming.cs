@@ -28,6 +28,9 @@ public class RitualMinigameTiming : RitualMinigame
     private Animator daggerAnimator;
 
     [SerializeField]
+    private SFXObject stabSFX;
+
+    [SerializeField]
     private ParticleSystem bloodFX;
 
     void Update()
@@ -124,6 +127,8 @@ public class RitualMinigameTiming : RitualMinigame
         daggerCooldown = true;
 
         daggerAnimator.SetTrigger("thrust");
+
+        AudioManager.PlaySFX(stabSFX, Camera.main.transform.position);
 
         bloodFX.Play();
 

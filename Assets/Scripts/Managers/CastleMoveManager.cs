@@ -7,7 +7,7 @@ public class CastleMoveManager : MonoBehaviour
 
     private float castleMoveTime = 0.5f;
 
-    private float[] castleEnvironmentPositions = { 25f, 0f, -25f };
+    private float[] castleEnvironmentPositions = { 27.5f, 0f, -27.5f };
     private Vector2 castleMoveVelocity;
 
     private Vector3 castleTargetPosition = new Vector3();
@@ -24,12 +24,20 @@ public class CastleMoveManager : MonoBehaviour
     [SerializeField]
     private EnvironmentInteractable rightMover;
 
+    [SerializeField]
+    private SFXObject castleMoveSFX;
+
+    void Awake()
+    {
+        EnthrallMinigameManager.OnToggleCastleVisuals += ToggleMovers;
+        IntroManager.OnToggleCastleMovement += ToggleMovers;
+        IntroManager.OnSetVampireRoom += SetVampireRoom;
+    }
+
     private void Start()
     {
         leftMover.OnEnvironmentInteracted += TryMoveLeft;
         rightMover.OnEnvironmentInteracted += TryMoveRight;
-
-        EnthrallMinigameManager.OnToggleCastleVisuals += ToggleMovers;
     }
 
     void OnDisable()
@@ -38,6 +46,8 @@ public class CastleMoveManager : MonoBehaviour
         rightMover.OnEnvironmentInteracted -= TryMoveRight;
 
         EnthrallMinigameManager.OnToggleCastleVisuals -= ToggleMovers;
+        IntroManager.OnToggleCastleMovement -= ToggleMovers;
+        IntroManager.OnSetVampireRoom -= SetVampireRoom;
     }
 
     private void Update()
@@ -87,6 +97,8 @@ public class CastleMoveManager : MonoBehaviour
 
         castleTargetPosition = new Vector3(castleEnvironmentPositions[currentPosition], 0f, 0f);
 
+        AudioManager.PlaySFX(castleMoveSFX, Camera.main.transform.position);
+
         ResolveMoverButtons();
     }
 
@@ -101,6 +113,15 @@ public class CastleMoveManager : MonoBehaviour
 
         castleTargetPosition = new Vector3(castleEnvironmentPositions[currentPosition], 0f, 0f);
 
+        AudioManager.PlaySFX(castleMoveSFX, Camera.main.transform.position);
+
+        ResolveMoverButtons();
+    }
+
+    private void SetVampireRoom()
+    {
+        currentPosition = 2;
+        castleTargetPosition = new Vector3(castleEnvironmentPositions[currentPosition], 0f, 0f);
         ResolveMoverButtons();
     }
 

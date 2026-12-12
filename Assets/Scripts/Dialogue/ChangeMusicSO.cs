@@ -4,4 +4,5 @@ using UnityEngine;
 public class ChangeMusicSO : ConversationNode
 {
     public AudioClip newMusicTrack;
+    public float trackVolume;
 }

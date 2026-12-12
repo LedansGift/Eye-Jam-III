@@ -23,6 +23,18 @@ public class RitualMinigameAbundance : RitualMinigame
     [SerializeField]
     private AnimationCurve rotateSpeedCurve;
 
+    [SerializeField]
+    private Animator minigameAnimator;
+
+    [SerializeField]
+    private ParticleSystem pulseFX;
+
+    [SerializeField]
+    private SFXObject pulseSFX;
+
+    [SerializeField]
+    private SFXObject failSFX;
+
     void Update()
     {
         if (rotationStarted)
@@ -108,13 +120,17 @@ public class RitualMinigameAbundance : RitualMinigame
     {
         correctHitCounter = Mathf.Min(correctHitCounter + 1, maxCorrectHits);
         Debug.Log("Hits: " + correctHitCounter);
-        //Vfx for success
+
+        minigameAnimator.SetTrigger("pulse");
+        pulseFX.Play();
+        AudioManager.PlaySFX(pulseSFX, Camera.main.transform.position);
     }
 
     private void FailTiming()
     {
         correctHitCounter = Mathf.Max(correctHitCounter - 2, 0);
-        //Vfx for fail
+        minigameAnimator.SetTrigger("fail");
+        AudioManager.PlaySFX(failSFX, Camera.main.transform.position);
     }
 
     private IEnumerator FinishRotation()

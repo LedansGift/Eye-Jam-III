@@ -13,3 +13,4 @@ MonoBehaviour:
   m_Name: GameplayMusic
   m_EditorClassIdentifier: Assembly-CSharp::ChangeMusicSO
   newMusicTrack: {fileID: 8300000, guid: d595d7d4ca4357647a1cd71680e8353b, type: 3}
+  trackVolume: 0.6

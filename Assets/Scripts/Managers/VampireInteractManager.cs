@@ -1,7 +1,11 @@
+using System;
 using UnityEngine;
 
 public class VampireInteractManager : MonoBehaviour
 {
+    [SerializeField]
+    private bool openCastleOnConvoEnd = false;
+
     private int conversationIndex = 0;
 
     [SerializeField]
@@ -15,6 +19,8 @@ public class VampireInteractManager : MonoBehaviour
 
     [SerializeField]
     private SFXObject conversationStartSFX;
+
+    public static Action OnOpenCastle;
 
     private void Start()
     {
@@ -37,6 +43,12 @@ public class VampireInteractManager : MonoBehaviour
 
     private void EndConversation()
     {
+        if (openCastleOnConvoEnd)
+        {
+            openCastleOnConvoEnd = false;
+            OnOpenCastle?.Invoke();
+        }
+
         PlayerInteractor.Instance.DelayInteractorUnbusy();
 
         conversationIndex++;
@@ -47,10 +59,23 @@ public class VampireInteractManager : MonoBehaviour
         if (conversationIndex >= availableConversations.Length)
         {
             //Popup saying the mirror remains quiet
+
+            TextBarkManager.SpawnBark(
+                vampireInteract.transform.position,
+                Vector2.zero,
+                "The mirror remains silent",
+                Color.crimson
+            );
+
             return;
         }
 
         StartConversation(availableConversations[conversationIndex]);
+    }
+
+    public void SetOpenCastleOnConversationEnd()
+    {
+        openCastleOnConvoEnd = true;
     }
 
     public bool AreRequiredConversationsFinished()

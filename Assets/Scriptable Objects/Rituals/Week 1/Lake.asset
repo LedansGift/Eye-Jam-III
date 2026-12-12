@@ -19,5 +19,5 @@ MonoBehaviour:
   powerAdjust: 50
   presenceAdjust: 25
   threatAdjust: 20
-  ritualType: 0
+  ritualType: 1
   apocalypticRitual: 0

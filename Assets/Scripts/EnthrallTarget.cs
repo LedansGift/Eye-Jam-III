@@ -1,6 +1,8 @@
 using System;
 using UnityEngine;
 
+using Random = UnityEngine.Random;
+
 public class EnthrallTarget : MonoBehaviour
 {
     private bool targetActive = false;
@@ -13,8 +15,13 @@ public class EnthrallTarget : MonoBehaviour
 
     private EnthrallMinigameSpawner minigameSpawner;
 
-    [SerializeField]
     private float targetMovementSpeed = 3f;
+
+    [SerializeField]
+    private float targetMovementSpeedMin = 3f;
+
+    [SerializeField]
+    private float targetMovementSpeedMax = 4f;
 
     [SerializeField]
     private float enthrallDecaySpeed = 2f;
@@ -116,8 +123,19 @@ public class EnthrallTarget : MonoBehaviour
         enthralled = false;
         enthrallMeter = 0f;
 
+        targetMovementSpeed = Random.Range(targetMovementSpeedMin, targetMovementSpeedMax);
+
         targetInteract.ToggleActive(true);
         targetVisual.SetActive(true);
+
+        if (movementDirection.x < 0)
+        {
+            targetVisual.transform.localScale = new Vector3(-2f, 2f, 1f);
+        }
+        else
+        {
+            targetVisual.transform.localScale = new Vector3(2f, 2f, 1f);
+        }
 
         transform.position = spawnPosition;
         this.movementDirection = movementDirection;

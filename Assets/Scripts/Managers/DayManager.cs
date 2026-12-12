@@ -96,7 +96,7 @@ public class DayManager : MonoBehaviour
         OnToggleConfirmationUI?.Invoke(this, true);
     }
 
-    public void EndDay()
+    public virtual void EndDay()
     {
         bool weekFailed = AttributeManager.Instance.EvaluateAttributeFailConditions();
 

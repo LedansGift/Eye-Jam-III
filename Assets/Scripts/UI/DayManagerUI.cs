@@ -15,6 +15,9 @@ public class DayManagerUI : MonoBehaviour
     [SerializeField]
     private Animator dayEndAnimator;
 
+    [SerializeField]
+    private SFXObject dayResultsSFX;
+
     private void Start()
     {
         DayManager.OnToggleConfirmationUI += ToggleConfirmationUI;
@@ -75,6 +78,9 @@ public class DayManagerUI : MonoBehaviour
     private IEnumerator DelayedAnimPlay(bool weekFailed)
     {
         yield return new WaitForSeconds(3f);
+
+        AudioManager.PlaySFX(dayResultsSFX, Camera.main.transform.position);
+
         if (weekFailed)
         {
             dayEndAnimator.SetTrigger("fail");

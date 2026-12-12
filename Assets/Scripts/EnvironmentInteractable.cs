@@ -13,6 +13,9 @@ public class EnvironmentInteractable
     [SerializeField]
     protected GameObject hoverOverVisual;
 
+    [SerializeField]
+    private SFXObject clickSFX;
+
     public Action OnEnvironmentInteracted;
 
     public Action OnEnvironmentEntered;
@@ -37,6 +40,8 @@ public class EnvironmentInteractable
 
         OnEnvironmentInteracted?.Invoke();
         hoverOverVisual.SetActive(false);
+
+        AudioManager.PlaySFX(clickSFX, Camera.main.transform.position);
     }
 
     public virtual void OnPointerEnter(PointerEventData eventData)

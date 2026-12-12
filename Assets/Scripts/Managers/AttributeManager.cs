@@ -7,7 +7,7 @@ public class AttributeManager : MonoBehaviour
     private int presenceValue = 0;
     private int threatValue = 0;
 
-    private const int POWER_MAX = 300;
+    private const int POWER_MAX = 400;
     private const int PRESENCE_MAX = 100;
     private const int PRESENCE_DANGER_THRESHOLD = 75;
     private const int THREAT_MAX = 100;

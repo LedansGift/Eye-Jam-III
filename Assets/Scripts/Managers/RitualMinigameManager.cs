@@ -23,6 +23,9 @@ public class RitualMinigameManager : MonoBehaviour
     [SerializeField]
     private RitualMinigame[] ritualMinigames;
 
+    [SerializeField]
+    private SFXObject ritualEndSFX;
+
     private void Start()
     {
         fader.SetCanvasGroupAlpha(0f);
@@ -94,6 +97,9 @@ public class RitualMinigameManager : MonoBehaviour
     private IEnumerator DelayedMinigameFinish(float ritualEffectiveness)
     {
         redFlashFader.ToggleFade(true);
+
+        AudioManager.PlaySFX(ritualEndSFX, Camera.main.transform.position);
+
         yield return new WaitForSeconds(2f);
 
         redFlashFader.ToggleFade(false);

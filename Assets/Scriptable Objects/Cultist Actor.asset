@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Cultist Actor
   m_EditorClassIdentifier: Assembly-CSharp::ActorSO
   rightSideCharacter: 0
-  actorName: Cultist
+  actorName: The Cultist
   actorNameColour: {r: 0.084905684, g: 0.084905684, b: 0.084905684, a: 1}
   dialogueSprites:
   - {fileID: 21300000, guid: 695bfafe6fe7cd4459f516d73ceab10d, type: 3}

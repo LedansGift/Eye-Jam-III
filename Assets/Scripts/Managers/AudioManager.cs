@@ -1,5 +1,8 @@
+using System;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class AudioManager : MonoBehaviour
 {
@@ -10,6 +13,8 @@ public class AudioManager : MonoBehaviour
     private static int sfxPoolCounter = 0;
     private float fadeCounter = 0f;
 
+    private float localMusicVolume = 1f;
+
     private bool fadeIn = false;
     private bool fadeOut = false;
 
@@ -17,12 +22,17 @@ public class AudioManager : MonoBehaviour
     private AudioSource musicAudioSource;
 
     [SerializeField]
+    private ChangeMusicSO defaultTrack;
+
+    [SerializeField]
     private AudioSource[] localSfxPool;
     private static AudioSource[] sfxPool;
+    private static EventHandler<ChangeMusicSO> OnNewMusicTrack;
 
     private void OnEnable()
     {
         PauseManager.OnMusicVolumeUpdated += UpdateMusicVolume;
+        OnNewMusicTrack += ChangeMusicEvent;
 
         sfxPool = localSfxPool;
         sfxPoolCounter = 0;
@@ -30,7 +40,15 @@ public class AudioManager : MonoBehaviour
 
     private void OnDisable()
     {
+        OnNewMusicTrack -= ChangeMusicEvent;
         PauseManager.OnMusicVolumeUpdated -= UpdateMusicVolume;
+
+        StopAllCoroutines();
+    }
+
+    void Start()
+    {
+        ChangeMusicTrack(defaultTrack.newMusicTrack, defaultTrack.trackVolume);
     }
 
     private void Update()
@@ -50,7 +68,7 @@ public class AudioManager : MonoBehaviour
         fadeIn = false;
         fadeOut = false;
 
-        musicAudioSource.volume = newVolume;
+        musicAudioSource.volume = newVolume * localMusicVolume;
     }
 
     private void FadeIn()
@@ -59,7 +77,11 @@ public class AudioManager : MonoBehaviour
 
         if (fadeCounter < 1f)
         {
-            float volume = Mathf.Lerp(0f, PlayerOptions.GetMusicVolume(), fadeCounter);
+            float volume = Mathf.Lerp(
+                0f,
+                PlayerOptions.GetMusicVolume() * localMusicVolume,
+                fadeCounter
+            );
             musicAudioSource.volume = volume;
         }
         else
@@ -76,7 +98,11 @@ public class AudioManager : MonoBehaviour
 
         if (fadeCounter < 1f)
         {
-            float volume = Mathf.Lerp(PlayerOptions.GetMusicVolume(), 0f, fadeCounter);
+            float volume = Mathf.Lerp(
+                PlayerOptions.GetMusicVolume() * localMusicVolume,
+                0f,
+                fadeCounter
+            );
             musicAudioSource.volume = volume;
         }
         else
@@ -106,9 +132,28 @@ public class AudioManager : MonoBehaviour
         FadeInMusic();
     }
 
-    public void ChangeMusicTrack(AudioClip newMusic)
+    public void ChangeMusicTrack(AudioClip newMusic, float musicVolume = 1f)
     {
+        if (!musicAudioSource.clip)
+        {
+            musicAudioSource.clip = newMusic;
+            localMusicVolume = musicVolume;
+            FadeInMusic();
+
+            return;
+        }
+
+        FadeOutMusic();
+
+        StartCoroutine(MusicChangeDelay(newMusic, musicVolume));
+    }
+
+    private IEnumerator MusicChangeDelay(AudioClip newMusic, float musicVolume)
+    {
+        yield return new WaitForSeconds(1f);
+
         musicAudioSource.clip = newMusic;
+        localMusicVolume = musicVolume;
         FadeInMusic();
     }
 
@@ -163,6 +208,16 @@ public class AudioManager : MonoBehaviour
             sFX.volume * PlayerOptions.GetSFXVolume(),
             sFX.pitch * pitchVariance
         );
+    }
+
+    private void ChangeMusicEvent(object sender, ChangeMusicSO musicSO)
+    {
+        ChangeMusicTrack(musicSO.newMusicTrack, musicSO.trackVolume);
+    }
+
+    public static void SetNewMusicTrack(ChangeMusicSO musicSO)
+    {
+        OnNewMusicTrack?.Invoke(null, musicSO);
     }
 
     private void UpdateMusicVolume(object sender, float newVolume)

@@ -8,6 +8,12 @@ public class BloodRitualManager : MonoBehaviour
     [SerializeField]
     private EnvironmentInteractable ritualInteract;
 
+    [SerializeField]
+    private ChangeMusicSO ritualMusic;
+
+    [SerializeField]
+    private ChangeMusicSO gameplayMusic;
+
     public static EventHandler<bool> OnToggleRitualUI;
     public static EventHandler<RitualSO> OnInitiateRitual;
 
@@ -39,12 +45,16 @@ public class BloodRitualManager : MonoBehaviour
     {
         activeRitual = ritual;
 
+        AudioManager.SetNewMusicTrack(ritualMusic);
+
         OnInitiateRitual?.Invoke(this, ritual);
     }
 
     public void FinishRitual(float ritualEffectiveness)
     {
         //Display results of ritual
+
+        AudioManager.SetNewMusicTrack(gameplayMusic);
 
         // Use properties of active ritual to remove blood, adjust attribute stats, apocalypse info etc
 
