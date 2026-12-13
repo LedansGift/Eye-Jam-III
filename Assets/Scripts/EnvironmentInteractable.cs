@@ -16,6 +16,9 @@ public class EnvironmentInteractable
     [SerializeField]
     private SFXObject clickSFX;
 
+    [SerializeField]
+    private SFXObject hoverSFX;
+
     public Action OnEnvironmentInteracted;
 
     public Action OnEnvironmentEntered;
@@ -41,7 +44,10 @@ public class EnvironmentInteractable
         OnEnvironmentInteracted?.Invoke();
         hoverOverVisual.SetActive(false);
 
-        AudioManager.PlaySFX(clickSFX, Camera.main.transform.position);
+        if (clickSFX)
+        {
+            AudioManager.PlaySFX(clickSFX, Camera.main.transform.position);
+        }
     }
 
     public virtual void OnPointerEnter(PointerEventData eventData)
@@ -53,6 +59,11 @@ public class EnvironmentInteractable
 
         OnEnvironmentEntered?.Invoke();
         hoverOverVisual.SetActive(true);
+
+        if (hoverSFX)
+        {
+            AudioManager.PlaySFX(hoverSFX, Camera.main.transform.position);
+        }
     }
 
     public virtual void OnPointerExit(PointerEventData eventData)

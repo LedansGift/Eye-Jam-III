@@ -32,7 +32,7 @@ AnimationClip:
         outWeight: 0.22069953
       - serializedVersion: 3
         time: 0.6666667
-        value: 10
+        value: 3
         inSlope: -10.01824
         outSlope: -10.01824
         tangentMode: 0
@@ -41,21 +41,21 @@ AnimationClip:
         outWeight: 0.22961158
       - serializedVersion: 3
         time: 1.3333334
-        value: -15
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
+        value: -5
+        inSlope: -14.337022
+        outSlope: -14.337022
+        tangentMode: 0
         weightedMode: 0
         inWeight: 0.33333334
-        outWeight: 0.33333334
+        outWeight: 0.23375882
       - serializedVersion: 3
         time: 2
         value: 0
-        inSlope: 65.01181
-        outSlope: 65.01181
+        inSlope: 33.53453
+        outSlope: 33.53453
         tangentMode: 0
         weightedMode: 0
-        inWeight: 0.19396324
+        inWeight: 0.23136719
         outWeight: 0.33333334
       m_PreInfinity: 2
       m_PostInfinity: 2
@@ -119,7 +119,7 @@ AnimationClip:
         outWeight: 0.22069953
       - serializedVersion: 3
         time: 0.6666667
-        value: 10
+        value: 3
         inSlope: -10.01824
         outSlope: -10.01824
         tangentMode: 0
@@ -128,21 +128,21 @@ AnimationClip:
         outWeight: 0.22961158
       - serializedVersion: 3
         time: 1.3333334
-        value: -15
-        inSlope: 0
-        outSlope: 0
-        tangentMode: 136
+        value: -5
+        inSlope: -14.337022
+        outSlope: -14.337022
+        tangentMode: 0
         weightedMode: 0
         inWeight: 0.33333334
-        outWeight: 0.33333334
+        outWeight: 0.23375882
       - serializedVersion: 3
         time: 2
         value: 0
-        inSlope: 65.01181
-        outSlope: 65.01181
+        inSlope: 33.53453
+        outSlope: 33.53453
         tangentMode: 0
         weightedMode: 0
-        inWeight: 0.19396324
+        inWeight: 0.23136719
         outWeight: 0.33333334
       m_PreInfinity: 2
       m_PostInfinity: 2

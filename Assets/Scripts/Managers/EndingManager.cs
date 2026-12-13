@@ -14,15 +14,19 @@ public enum EndingCard
     soulLost,
     unsatisfactoryWork,
     satisfactoryWork,
+    vampNoPower
 }
 
 public class EndingManager : DayManager
 {
     private const int POWER_MEDIUM_THRESHOLD = 250;
     private const int POWER_HIGH_THRESHOLD = 350;
-    private const int PRESENCE_HIGH_THRESHOLD = 75;
+    private const int PRESENCE_HIGH_THRESHOLD = 70;
 
     public static EventHandler<List<EndingCard>> OnShowEnding;
+
+    [SerializeField]
+    private ChangeMusicSO endingMusic;
 
     public override void EndDay()
     {
@@ -46,6 +50,13 @@ public class EndingManager : DayManager
         bool lowProfileObserved = false;
 
         List<EndingCard> endingCards = new List<EndingCard>();
+
+        if (SaveManager.Instance.GetPower() <= 0)
+        {
+            endingCards.Add(EndingCard.vampNoPower);
+            OnShowEnding?.Invoke(this, endingCards);
+            return;
+        }
 
         if (SaveManager.Instance.GetPower() >= POWER_HIGH_THRESHOLD)
         {
@@ -76,7 +87,10 @@ public class EndingManager : DayManager
 
             if (goodPowerGained)
             {
-                if (SaveManager.Instance.GetPresence() >= PRESENCE_HIGH_THRESHOLD)
+                if (
+                    (SaveManager.Instance.GetPresence() + SaveManager.Instance.GetThreat())
+                    >= (PRESENCE_HIGH_THRESHOLD * 2)
+                )
                 {
                     endingCards.Add(EndingCard.highPresence);
                 }
@@ -104,6 +118,8 @@ public class EndingManager : DayManager
                 endingCards.Add(EndingCard.unsatisfactoryWork);
             }
         }
+
+        AudioManager.SetNewMusicTrack(endingMusic);
 
         OnShowEnding?.Invoke(this, endingCards);
     }

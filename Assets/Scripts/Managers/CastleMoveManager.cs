@@ -7,7 +7,7 @@ public class CastleMoveManager : MonoBehaviour
 
     private float castleMoveTime = 0.5f;
 
-    private float[] castleEnvironmentPositions = { 27.5f, 0f, -27.5f };
+    private float[] castleEnvironmentPositions = { 24.5f, 0f, -25.5f };
     private Vector2 castleMoveVelocity;
 
     private Vector3 castleTargetPosition = new Vector3();

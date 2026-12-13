@@ -642,7 +642,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   musicAudioSource: {fileID: 1656348591342841990}
-  defaultTrack: {fileID: 11400000, guid: f863939368f31ce49abeb22c00dfcf87, type: 2}
+  defaultTrack: {fileID: 11400000, guid: a90745160b27ed34c81e922c4cbf70e1, type: 2}
   localSfxPool:
   - {fileID: 4456029107068955301}
   - {fileID: 972069522607633296}

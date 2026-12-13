@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96b5317de6fe1964eba54be1a3dde619, type: 3}
+  m_Name: Dialogue 1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  dialogues:
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - "(Is this\u2026?)"
+    - "(The mirror\u2026 where the spilled blood of a batkin shall bring about the
+      presence of The Vampire.)"
+    - "(Then\u2026)"
+    dialogueSprites: 000000000000000000000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - A visitor.
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - "(The face in the mirror\u2026)"
+    - Are you?
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Indeed. I am the Mistress of this estate.
+    - If you are here, you must be a disciple of mine, am I correct?
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - "(So it\u2019s true\u2026 a Vampire does reside within this old manor.)"
+    - "Well\u2026 I\u2019m not exactly\u2026"
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - You find yourself here in my manor, yet you do not seem to be a loyal follower.
+    - Why are you here?
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - "They\u2026 they chased me out."
+    - "My ears\u2026 my little wings\u2026"
+    - "They didn\u2019t want a bat around\u2026"
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - I see.
+    - Then I will grant unto you great power.
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - Great power?
+    dialogueSprites: 000000000000000000000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Yes, such that your wings shall take you wherever you please, all shall obey
+      you, and your fangs shall pierce even bones.
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - I-if I had that po-
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - I will need your help to bring this promise into fruition though. Three weeks
+      from today, I shall awaken into corporeal form.
+    - Yet, without the necessary preparations, I will not be able to unleash my true
+      and horrific power upon this realm.
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - "I see, s-so\u2026 you ne-"
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Contained within the manor, are a variety of rituals devised to increase the
+      power <sprite=0> of my manifestation. You will be the one to perform these.
+    - I shall caution however, that they are not subtle.
+    - 'The great reach and efficacy of them shall draw attention to our presence
+      <sprite=1>, and their hostility and danger shall pose a dreadful threat. <sprite=2>
+
+'
+    - Typically, my followers are to gather and enact my will through these rituals.
+    dialogueSprites: 00000000000000000000000000000000000000000000000000000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - "But I\u2019m your only follower."
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Indeed. However, I am certain you will be able to enact these rituals alone.
+      In lieu of other cultists, you may offer blood to perform them.
+    - I can grant you a small supply of blood each day. But, my loyal hand, I should
+      ask that you gather more yourself.
+    - "To this end, I will grant you the Vampiric power of hypnosis. You may lure
+      unsuspecting strangers into our manor, and drain of them a fine \u201Cwine\u201D
+      for use in your rituals."
+    dialogueSprites: 00000000000000000000000000000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - "So, I\u2019m to harvest blood from the masses, and grow your strength by performing
+      these \u201Crituals.\u201D"
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Precisely so.
+    - I am only able to maintain communion with you for so long every day.
+    - So I shall provide you with a sheaf of contracts every week on your study,
+      for you to further our aims through diplomacy and noble pursuits.
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - My study?
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Of course. As my most loyal follower, there is a comfortable room with bedding
+      for you to rest in.
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - "I see\u2026 thank you!"
+    dialogueSprites: 0000000000000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Good. Our work begins.
+    - Do not disappoint me, fledgeling.
+    dialogueSprites: 0000000000000000

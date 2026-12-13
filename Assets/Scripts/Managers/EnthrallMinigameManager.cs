@@ -8,6 +8,7 @@ public class EnthrallMinigameManager : MonoBehaviour
 
     private int bloodHarvested = 0;
 
+    private int BLOOD_PER_ENTHRALL_HUNTER = -5;
     private int BLOOD_PER_ENTHRALL_POOR = 4;
     private int BLOOD_PER_ENTHRALL_FAIR = 7;
     private int BLOOD_PER_ENTHRALL_RICH = 10;
@@ -22,6 +23,18 @@ public class EnthrallMinigameManager : MonoBehaviour
 
     [SerializeField]
     private EnthrallMinigameSpawner[] minigameSpawners;
+
+    [SerializeField]
+    private ChangeMusicSO enthrallMusic;
+
+    [SerializeField]
+    private ChangeMusicSO gameplayMusic;
+
+    [SerializeField]
+    private SFXObject enthrallSuccessSFX;
+
+    [SerializeField]
+    private SFXObject enthrallHunterSFX;
 
     [SerializeField]
     protected TutorialPopupUI tutorialPopup;
@@ -78,6 +91,8 @@ public class EnthrallMinigameManager : MonoBehaviour
         OnToggleMinigameUI?.Invoke(this, true);
         OnToggleCastleVisuals?.Invoke(this, false);
 
+        AudioManager.SetNewMusicTrack(enthrallMusic);
+
         if (SaveManager.Instance.GetEnthrallMinigamePlayed() && tutorialPopup)
         {
             EnthrallStart();
@@ -98,19 +113,30 @@ public class EnthrallMinigameManager : MonoBehaviour
         CursorManager.SetEnthrallCursor(true);
     }
 
-    public void EnthrallTarget()
+    public void EnthrallTarget(bool hostileTarget)
     {
-        switch (activeMinigame)
+        if (hostileTarget)
         {
-            case WineType.poor:
-                bloodHarvested += BLOOD_PER_ENTHRALL_POOR;
-                break;
-            case WineType.fair:
-                bloodHarvested += BLOOD_PER_ENTHRALL_FAIR;
-                break;
-            case WineType.rich:
-                bloodHarvested += BLOOD_PER_ENTHRALL_RICH;
-                break;
+            bloodHarvested += BLOOD_PER_ENTHRALL_HUNTER;
+
+            AudioManager.PlaySFX(enthrallHunterSFX, Camera.main.transform.position);
+        }
+        else
+        {
+            switch (activeMinigame)
+            {
+                case WineType.poor:
+                    bloodHarvested += BLOOD_PER_ENTHRALL_POOR;
+                    break;
+                case WineType.fair:
+                    bloodHarvested += BLOOD_PER_ENTHRALL_FAIR;
+                    break;
+                case WineType.rich:
+                    bloodHarvested += BLOOD_PER_ENTHRALL_RICH;
+                    break;
+            }
+
+            AudioManager.PlaySFX(enthrallSuccessSFX, Camera.main.transform.position);
         }
 
         OnGainBloodUI?.Invoke(this, bloodHarvested);
@@ -127,6 +153,8 @@ public class EnthrallMinigameManager : MonoBehaviour
     private IEnumerator DelayedMinigameFinish()
     {
         ScreenDarkenerUI.ToggleDarkness(true);
+
+        AudioManager.SetNewMusicTrack(gameplayMusic);
 
         yield return new WaitForSeconds(5f);
 

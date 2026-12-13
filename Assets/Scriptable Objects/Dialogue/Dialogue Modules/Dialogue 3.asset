@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96b5317de6fe1964eba54be1a3dde619, type: 3}
+  m_Name: Dialogue 3
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  dialogues:
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - "(The mirror is twisting again, it\u2019s her!)"
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - "Ahh\u2026 I can feel my power growing already!"
+    - My loyal disciple, your work is excellent! That of a hundred thralls!
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - "Really?! I\u2019m so glad\u2026"
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Indeed. Alas, I am far from my complete horror.
+    - You will continue to work for me.
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - Of course!
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Excellent. I have prepared a fresh sheaf of contracts for you. It is time for
+      us to increase the strength of the manor in preparation for my awakening.
+    - Enact my will mindfully this week, my follower.
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - Naturally!
+    dialogueSprites: 00000000

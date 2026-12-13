@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6da3509c313889d4d8a193ef5e6c84d3, type: 3}
   m_Name: Screen Move Whoosh
   m_EditorClassIdentifier: Assembly-CSharp::SFXObject
-  sfxClip: {fileID: 8300000, guid: 737a9ecfafab78c4ca00eb60a816424b, type: 3}
+  sfxClip: {fileID: 8300000, guid: 3a0bdd6573a31da40945a6dcdb144e03, type: 3}
   volume: 1
-  pitch: 1.5
+  pitch: 1.25

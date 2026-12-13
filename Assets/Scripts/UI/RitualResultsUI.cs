@@ -7,6 +7,9 @@ public class RitualResultsUI : MonoBehaviour
     private CanvasGroupFader resultsFader;
 
     [SerializeField]
+    private CanvasGroupFader apocalypseFader;
+
+    [SerializeField]
     private TextMeshProUGUI ritualEffectivenessText;
 
     [SerializeField]
@@ -21,6 +24,7 @@ public class RitualResultsUI : MonoBehaviour
     void Start()
     {
         resultsFader.SetCanvasGroupAlpha(0f);
+        apocalypseFader.SetCanvasGroupAlpha(0f);
     }
 
     public void SetRitualResults(
@@ -30,6 +34,8 @@ public class RitualResultsUI : MonoBehaviour
         int threatAdjust
     )
     {
+        apocalypseFader.SetCanvasGroupAlpha(0f);
+
         ritualEffectivenessText.text = (ritualEffectiveness * 100f).ToString("0") + "%";
 
         powerText.text = powerAdjust.ToString();
@@ -53,8 +59,13 @@ public class RitualResultsUI : MonoBehaviour
         threatText.text = threatPre + threatAdjust.ToString() + "%";
     }
 
-    public void ToggleFader(bool toggle)
+    public void ToggleFader(bool toggle, bool apocalypse)
     {
         resultsFader.ToggleFade(toggle);
+
+        if (apocalypse && toggle)
+        {
+            apocalypseFader.ToggleFade(true);
+        }
     }
 }

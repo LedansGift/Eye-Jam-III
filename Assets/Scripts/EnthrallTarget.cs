@@ -1,6 +1,6 @@
 using System;
 using UnityEngine;
-
+using UnityEngine.UI;
 using Random = UnityEngine.Random;
 
 public class EnthrallTarget : MonoBehaviour
@@ -18,6 +18,9 @@ public class EnthrallTarget : MonoBehaviour
     private float targetMovementSpeed = 3f;
 
     [SerializeField]
+    private bool hostileTarget = false;
+
+    [SerializeField]
     private float targetMovementSpeedMin = 3f;
 
     [SerializeField]
@@ -33,15 +36,18 @@ public class EnthrallTarget : MonoBehaviour
     private GameObject targetVisual;
 
     [SerializeField]
-    private Transform enthrallIndicator;
+    private SpriteRenderer enthrallIndicator;
 
     [SerializeField]
     private EnthrallInteractable targetInteract;
 
+    [SerializeField]
+    private AudioSource enthrallAudioLoop;
+
     private void Start()
     {
         targetVisual.SetActive(false);
-        enthrallIndicator.localScale = Vector3.zero;
+        enthrallIndicator.color = new Color(1f, 1f, 1f, 0f);
 
         DisableTarget();
 
@@ -66,6 +72,7 @@ public class EnthrallTarget : MonoBehaviour
 
         if (enthralled)
         {
+            enthrallAudioLoop.volume = 0f;
             return;
         }
 
@@ -82,22 +89,25 @@ public class EnthrallTarget : MonoBehaviour
         if (enthrallActive)
         {
             enthrallMeter += Time.deltaTime;
+            enthrallAudioLoop.volume = 1f;
         }
         else
         {
             enthrallMeter -= enthrallDecaySpeed * Time.deltaTime;
             enthrallMeter = Mathf.Max(enthrallMeter - enthrallDecaySpeed * Time.deltaTime, 0f);
+            enthrallAudioLoop.volume = 0f;
         }
 
         //Update visual
         float enthrallRatio = enthrallMeter / enthrallThreshold;
 
-        enthrallIndicator.localScale = new Vector3(enthrallRatio, enthrallRatio, 1f);
+        //enthrallIndicator.localScale = new Vector3(enthrallRatio, enthrallRatio, 1f);
+        enthrallIndicator.color = new Color(1f, 1f, 1f, enthrallRatio);
 
         if (enthrallMeter > enthrallThreshold)
         {
             enthralled = true;
-            minigameSpawner.TargetEnthralled();
+            minigameSpawner.TargetEnthralled(hostileTarget);
         }
     }
 
@@ -146,6 +156,8 @@ public class EnthrallTarget : MonoBehaviour
         targetActive = false;
         targetInteract.ToggleActive(false);
         targetVisual.SetActive(false);
+
+        enthrallAudioLoop.volume = 0f;
     }
 
     public void CleanupTarget()

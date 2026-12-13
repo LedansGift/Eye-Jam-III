@@ -263,6 +263,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnvironmentInteractable
   hoverOverVisual: {fileID: 9022639911931128157}
   clickSFX: {fileID: 11400000, guid: edebfa36968ede54ba13f6a0ff479744, type: 2}
+  hoverSFX: {fileID: 11400000, guid: 3ab8c471ffb8a504d8c0f68247161f4e, type: 2}
 --- !u!61 &7475795423016416192
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -22,15 +22,12 @@ public class IntroManager : MonoBehaviour
         VampireInteractManager.OnOpenCastle -= OpenCastle;
     }
 
-    private void OpenCastle()
-    {
-        OnToggleCastleMovement?.Invoke(this, true);
-    }
-
     private void Start()
     {
         OnSetVampireRoom?.Invoke();
         OnToggleCastleMovement?.Invoke(this, false);
+
+        SaveManager.Instance.ResetSave();
 
         MainGameplayUI.ToggleGameplayUI(false);
 
@@ -49,5 +46,10 @@ public class IntroManager : MonoBehaviour
     public void StartDay()
     {
         PlayerInteractor.Instance.DelayInteractorUnbusy();
+    }
+
+    private void OpenCastle()
+    {
+        OnToggleCastleMovement?.Invoke(this, true);
     }
 }

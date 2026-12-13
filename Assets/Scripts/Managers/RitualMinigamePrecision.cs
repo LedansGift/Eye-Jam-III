@@ -8,16 +8,19 @@ public class RitualMinigamePrecision : RitualMinigame
     private bool inputHeld = false;
     private float barStationaryTimeCount = 0f;
     private float barStationaryTimeDuration = 2f;
-    private float minStationaryTime = 1.5f;
-    private float maxStationaryTime = 2.5f;
+    private float minStationaryTime = 1.25f;
+    private float maxStationaryTime = 2.25f;
     private float correctZoneTime = 0f;
-    private float maxCorrectZoneTime = 5f;
+    private float maxCorrectZoneTime = 6.5f;
+
+    private float chantVolume = 0.2f;
 
     private float minigameTimer = 0f;
 
     private float minigameDuration = 10f;
 
-    private float distanceToBarForPoints = 1f;
+    [SerializeField]
+    private float distanceToBarForPoints = 0.5f;
 
     [SerializeField]
     private float barMoveTime = 0.5f;
@@ -50,6 +53,14 @@ public class RitualMinigamePrecision : RitualMinigame
 
     [SerializeField]
     private Animator minigameAnimator;
+
+    [SerializeField]
+    private AudioSource chantAudio;
+
+    void Awake()
+    {
+        chantAudio.volume = 0f;
+    }
 
     void Update()
     {
@@ -135,10 +146,12 @@ public class RitualMinigamePrecision : RitualMinigame
         {
             correctZoneTime += Time.deltaTime;
             minigameAnimator.SetBool("active", true);
+            chantAudio.volume = chantVolume;
         }
         else
         {
             minigameAnimator.SetBool("active", false);
+            chantAudio.volume = 0f;
         }
 
         // Debug.Log(
@@ -212,6 +225,7 @@ public class RitualMinigamePrecision : RitualMinigame
         ritualEffectiveness = correctZoneTime / maxCorrectZoneTime;
 
         minigameAnimator.SetBool("active", false);
+        chantAudio.volume = 0f;
 
         yield return new WaitForSeconds(2f);
 

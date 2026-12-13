@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7efdf385ad015e4b9182ca0dfc4cf26, type: 3}
   m_Name: DialogueMusic
   m_EditorClassIdentifier: Assembly-CSharp::ChangeMusicSO
-  newMusicTrack: {fileID: 8300000, guid: 19ece255f5d347640b037f7652c228bc, type: 3}
+  newMusicTrack: {fileID: 8300000, guid: fa1bcc3a7abeda94bb09ed1d1abb4e1a, type: 3}
   trackVolume: 1

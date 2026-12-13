@@ -15,4 +15,4 @@ MonoBehaviour:
   conversationNodes:
   - {fileID: 11400000, guid: 63a52246b7c6d434bbb30da57b055d21, type: 2}
   - {fileID: 11400000, guid: f76b36b01152dbf4c974fa4e7bf45ba6, type: 2}
-  - {fileID: 11400000, guid: f863939368f31ce49abeb22c00dfcf87, type: 2}
+  - {fileID: 11400000, guid: a90745160b27ed34c81e922c4cbf70e1, type: 2}

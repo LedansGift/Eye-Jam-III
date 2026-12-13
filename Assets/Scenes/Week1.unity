@@ -169,15 +169,15 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: ce742ebca5e998e459187287e8843d79, type: 2}
     - target: {fileID: 2843283327452056743, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0.75
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2843283327452056743, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2843283327452056743, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0.75
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2955727027455223188, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_Alpha
@@ -197,15 +197,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3062748515970110908, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0.75
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3062748515970110908, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3062748515970110908, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0.75
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3270508795442329588, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_Pivot.x
@@ -289,31 +289,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3381969507405427916, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3518588634316055091, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3518588634316055091, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3518588634316055091, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3775907244078376595, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3775907244078376595, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0.531
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3775907244078376595, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0.531
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3955352681656423692, guid: 9cfa0e7576bb54445af7a87d8b41d535, type: 3}
       propertyPath: contractSO
@@ -670,12 +670,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3584865146314981925, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
       propertyPath: availableConversations.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3584865146314981925, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
       propertyPath: 'availableConversations.Array.data[0]'
       value: 
       objectReference: {fileID: 11400000, guid: 97a7a608c8662134e8eb3220babd7d1c, type: 2}
+    - target: {fileID: 3584865146314981925, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: 'availableConversations.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: d40ec9e23d603f144ae3cbe8adcf7c56, type: 2}
     - target: {fileID: 5941700591931291854, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
       propertyPath: overrideDayChecks
       value: 0
@@ -723,7 +727,37 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2240562696742968997, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 6575257075686898811, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 7483970178108358125, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 6710809824619549880, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 2490620596420421450, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 4344282496877761398, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 4603449743718754091, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 6579082819838103517, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 3948748549111735671, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 4818118161525586542, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
 --- !u!1 &509645300
 GameObject:

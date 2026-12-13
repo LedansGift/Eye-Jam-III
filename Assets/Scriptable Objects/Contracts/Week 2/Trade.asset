@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ContractSO
   contractName: Trade Agreement
   contractDesc: "Forthwith, a trade deal shall be commenced between the local townships
-    and the manor. \n\nThe manor shall receive candle wax, sharp blades, and chalk;
-    while sending out pulverised bone, \u201Cwine\u201D, and waxy hides."
+    and the manor. \n\nThe manor shall receive candle wax, sharp blades, and chalk.
+    In return, the manor will send out pulverised bone, \u201Cwine\u201D, and waxy
+    hides."
   powerAdjust: 10
   presenceAdjust: 15
   threatAdjust: -15

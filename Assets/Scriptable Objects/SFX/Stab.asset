@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6da3509c313889d4d8a193ef5e6c84d3, type: 3}
   m_Name: Stab
   m_EditorClassIdentifier: Assembly-CSharp::SFXObject
-  sfxClip: {fileID: 8300000, guid: 09f812e1f65252f438ec79fe02947d69, type: 3}
-  volume: 0.5
-  pitch: 0.8
+  sfxClip: {fileID: 8300000, guid: 81bbcd65774c2e44985d904b15bd2d64, type: 3}
+  volume: 0.25
+  pitch: 1

@@ -110,6 +110,7 @@ public class BloodRitualUI : MonoBehaviour
         }
 
         UpdateStartRitualButton();
+        UpdatePageCounter();
         UpdateBloodCostText();
     }
 

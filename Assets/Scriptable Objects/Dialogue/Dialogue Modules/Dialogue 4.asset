@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96b5317de6fe1964eba54be1a3dde619, type: 3}
+  m_Name: Dialogue 4
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  dialogues:
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - My loyal servant.
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - Lady of the manor!
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - I must ask that if you are to incidentally cause any more casualties in the
+      process of harvesting blood, you shall dispose of the corpse correctly!
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: fe9f65ce395c2fe41b02c0faf930f190, type: 2}
+    dialogue:
+    - "Ah\u2026 I\u2019m sorry, it was an accident\u2026"
+    - "It won\u2019t happen again!"
+    dialogueSprites: 00000000
+  - actor: {fileID: 11400000, guid: d767bc35dbf09f746a9568662daaec18, type: 2}
+    dialogue:
+    - Correct, it shall not.
+    dialogueSprites: 00000000

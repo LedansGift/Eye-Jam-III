@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: 3068c9fd87ce56a448d98be24a99fed0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5883274408541197763
+    second: the_wisps_0
+  - first:
+      213: 8897681266121779506
+    second: the_wisps_1
+  - first:
+      213: -1400548521686296940
+    second: the_wisps_2
+  - first:
+      213: -3410530718153368114
+    second: the_wisps_3
+  - first:
+      213: -7789181494477998574
+    second: the_wisps_4
+  - first:
+      213: 8119972502437644757
+    second: the_wisps_5
+  - first:
+      213: -1842678037570603706
+    second: the_wisps_6
+  - first:
+      213: 6535413401824954769
+    second: the_wisps_7
+  - first:
+      213: 2573381899822509466
+    second: the_wisps_8
+  - first:
+      213: 5865448283091813069
+    second: the_wisps_9
+  - first:
+      213: 8491383029211785553
+    second: the_wisps_10
+  - first:
+      213: -5335329986745695108
+    second: the_wisps_11
+  - first:
+      213: 8951942496002315683
+    second: the_wisps_12
+  - first:
+      213: -7981919762353969141
+    second: the_wisps_13
+  - first:
+      213: 6484675503737327487
+    second: the_wisps_14
+  - first:
+      213: 7236793120777087718
+    second: the_wisps_15
+  - first:
+      213: -830426531635562560
+    second: the_wisps_16
+  - first:
+      213: 7928310995086980862
+    second: the_wisps_17
+  - first:
+      213: 5516069485312739612
+    second: the_wisps_18
+  - first:
+      213: -8185224987303124877
+    second: the_wisps_19
+  - first:
+      213: -245004432030239309
+    second: the_wisps_20
+  - first:
+      213: 8603973583537483976
+    second: the_wisps_21
+  - first:
+      213: 7146625312424802902
+    second: the_wisps_22
+  - first:
+      213: -2270069629033415543
+    second: the_wisps_23
+  - first:
+      213: 7605615755887283653
+    second: the_wisps_24
+  - first:
+      213: -4499206960440031526
+    second: the_wisps_25
+  - first:
+      213: 519181261670473965
+    second: the_wisps_26
+  - first:
+      213: 309442303170598162
+    second: the_wisps_27
+  - first:
+      213: -4864781012036841667
+    second: the_wisps_28
+  - first:
+      213: -1336201676944295499
+    second: the_wisps_29
+  - first:
+      213: 5160741840149046419
+    second: the_wisps_30
+  - first:
+      213: -8438392335052670081
+    second: the_wisps_31
+  - first:
+      213: 4624783663020890468
+    second: the_wisps_32
+  - first:
+      213: -776566492134614035
+    second: the_wisps_33
+  - first:
+      213: -1215919621369285001
+    second: the_wisps_34
+  - first:
+      213: -5694628974505644234
+    second: the_wisps_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: the_wisps_0
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 629
+        width: 124
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c59e3557e695a150800000000000000
+      internalID: 5883274408541197763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_1
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 622
+        width: 124
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23926d738f9ea7b70800000000000000
+      internalID: 8897681266121779506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_2
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 627
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496903a3a80409ce0800000000000000
+      internalID: -1400548521686296940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_3
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 627
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd19e0b16c5ba0d0800000000000000
+      internalID: -3410530718153368114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_4
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 620
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216b79a13b447e390800000000000000
+      internalID: -7789181494477998574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_5
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 620
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d94cb138ffefa070800000000000000
+      internalID: 8119972502437644757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_6
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 496
+        width: 178
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645b037761e7d66e0800000000000000
+      internalID: -1842678037570603706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_7
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 586
+        width: 80
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1998a14ecd372ba50800000000000000
+      internalID: 6535413401824954769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_8
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 463
+        width: 78
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d275a143d76b320800000000000000
+      internalID: 2573381899822509466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_9
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 454
+        width: 78
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2cc121322466150800000000000000
+      internalID: 5865448283091813069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_10
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 494
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159e2f330e377d570800000000000000
+      internalID: 8491383029211785553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_11
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 487
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74888415a915f5b0800000000000000
+      internalID: -5335329986745695108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_12
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 427
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a511fb4540bb3c70800000000000000
+      internalID: 8951942496002315683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_13
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 444
+        width: 53
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08a83324468a3190800000000000000
+      internalID: -7981919762353969141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_14
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 307
+        width: 83
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fc0fb63023ef950800000000000000
+      internalID: 6484675503737327487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_15
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 313
+        width: 50
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eaa8ec40014e6460800000000000000
+      internalID: 7236793120777087718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_16
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 385
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c77dc1287bb974f0800000000000000
+      internalID: -830426531635562560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_17
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 338
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6bbf218d4070e60800000000000000
+      internalID: 7928310995086980862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_18
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 338
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c190074b8f30d8c40800000000000000
+      internalID: 5516069485312739612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_19
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 288
+        width: 48
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3706521cd3d386e80800000000000000
+      internalID: -8185224987303124877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_20
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 283
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5f07464c1999cf0800000000000000
+      internalID: -245004432030239309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_21
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 245
+        width: 69
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0b89f6364776770800000000000000
+      internalID: 8603973583537483976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_22
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 240
+        width: 50
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a35e17bd9ed2360800000000000000
+      internalID: 7146625312424802902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_23
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 245
+        width: 54
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c7f0223b71f70e0800000000000000
+      internalID: -2270069629033415543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_24
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 238
+        width: 54
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd86c3db339c8960800000000000000
+      internalID: 7605615755887283653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_25
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 174
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6c1087b1b9f81c0800000000000000
+      internalID: -4499206960440031526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_26
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 233
+        width: 50
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de068e35b90843700800000000000000
+      internalID: 519181261670473965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_27
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 141
+        width: 79
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21556fe922c5b4400800000000000000
+      internalID: 309442303170598162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_28
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 194
+        width: 138
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f8a7bb173dc7cb0800000000000000
+      internalID: -4864781012036841667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_29
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 188
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9347187abd47de0800000000000000
+      internalID: -1336201676944295499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_30
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 181
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394649f5c53ae9740800000000000000
+      internalID: 5160741840149046419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_31
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 98
+        width: 120
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b7ec931eec4ea80800000000000000
+      internalID: -8438392335052670081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_32
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 91
+        width: 120
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469d3650d388e2040800000000000000
+      internalID: 4624783663020890468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_33
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 61
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb58dbc3e41935f0800000000000000
+      internalID: -776566492134614035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_34
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 53
+        width: 107
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7763bdceb8f202fe0800000000000000
+      internalID: -1215919621369285001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: the_wisps_35
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 54
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fa1fe7e1d98f0b0800000000000000
+      internalID: -5694628974505644234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      the_wisps_0: 5883274408541197763
+      the_wisps_1: 8897681266121779506
+      the_wisps_10: 8491383029211785553
+      the_wisps_11: -5335329986745695108
+      the_wisps_12: 8951942496002315683
+      the_wisps_13: -7981919762353969141
+      the_wisps_14: 6484675503737327487
+      the_wisps_15: 7236793120777087718
+      the_wisps_16: -830426531635562560
+      the_wisps_17: 7928310995086980862
+      the_wisps_18: 5516069485312739612
+      the_wisps_19: -8185224987303124877
+      the_wisps_2: -1400548521686296940
+      the_wisps_20: -245004432030239309
+      the_wisps_21: 8603973583537483976
+      the_wisps_22: 7146625312424802902
+      the_wisps_23: -2270069629033415543
+      the_wisps_24: 7605615755887283653
+      the_wisps_25: -4499206960440031526
+      the_wisps_26: 519181261670473965
+      the_wisps_27: 309442303170598162
+      the_wisps_28: -4864781012036841667
+      the_wisps_29: -1336201676944295499
+      the_wisps_3: -3410530718153368114
+      the_wisps_30: 5160741840149046419
+      the_wisps_31: -8438392335052670081
+      the_wisps_32: 4624783663020890468
+      the_wisps_33: -776566492134614035
+      the_wisps_34: -1215919621369285001
+      the_wisps_35: -5694628974505644234
+      the_wisps_4: -7789181494477998574
+      the_wisps_5: 8119972502437644757
+      the_wisps_6: -1842678037570603706
+      the_wisps_7: 6535413401824954769
+      the_wisps_8: 2573381899822509466
+      the_wisps_9: 5865448283091813069
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

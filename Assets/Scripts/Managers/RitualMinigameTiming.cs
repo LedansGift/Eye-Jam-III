@@ -8,9 +8,9 @@ public class RitualMinigameTiming : RitualMinigame
     private bool daggerCooldown = false;
     private int timesAttacked = 0;
     private int attacksAllowed = 3;
-    private float daggerMoveTime = 0.5f;
+    private float daggerMoveTime = 0.35f;
     private float daggerCooldownTime = 0.5f;
-    private float distanceForMovementSwap = 1f;
+    private float distanceForMovementSwap = 0.1f;
     private Vector3 movementVelocity;
 
     [SerializeField]
@@ -18,6 +18,9 @@ public class RitualMinigameTiming : RitualMinigame
 
     [SerializeField]
     private Transform rightMaxDistance;
+
+    [SerializeField]
+    private Transform hitTarget;
 
     private Transform movementTarget;
 
@@ -109,10 +112,13 @@ public class RitualMinigameTiming : RitualMinigame
 
     private float CalculateDaggerAccuracy()
     {
-        float distanceToCenter = Mathf.Abs(ritualDaggerTransform.position.x);
+        float distanceToTarget = Mathf.Abs(hitTarget.position.x - ritualDaggerTransform.position.x);
 
         return Mathf.Clamp01(
-            AdditionalMath.Remap(distanceToCenter, rightMaxDistance.position.x, 0f, 0f, 1f)
+            Mathf.Pow(
+                AdditionalMath.Remap(distanceToTarget, rightMaxDistance.position.x, 0f, 0f, 1f),
+                2f
+            )
         );
     }
 

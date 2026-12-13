@@ -128,7 +128,7 @@ public class RitualMinigameAbundance : RitualMinigame
 
     private void FailTiming()
     {
-        correctHitCounter = Mathf.Max(correctHitCounter - 2, 0);
+        correctHitCounter = Mathf.Max(correctHitCounter - 1, 0);
         minigameAnimator.SetTrigger("fail");
         AudioManager.PlaySFX(failSFX, Camera.main.transform.position);
     }

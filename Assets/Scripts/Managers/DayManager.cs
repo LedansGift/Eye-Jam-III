@@ -20,6 +20,9 @@ public class DayManager : MonoBehaviour
     [SerializeField]
     private BloodWineSelectManager wineSelectManager;
 
+    [SerializeField]
+    private ChangeMusicSO badEndMusic;
+
     public static EventHandler<bool> OnToggleConfirmationUI;
     public static EventHandler<bool> OnToggleLoadingScreenUI;
 
@@ -99,6 +102,11 @@ public class DayManager : MonoBehaviour
     public virtual void EndDay()
     {
         bool weekFailed = AttributeManager.Instance.EvaluateAttributeFailConditions();
+
+        if (weekFailed)
+        {
+            AudioManager.SetNewMusicTrack(badEndMusic);
+        }
 
         OnToggleLoadingScreenUI?.Invoke(this, weekFailed);
     }

@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public class AttributeManager : MonoBehaviour
@@ -9,15 +10,17 @@ public class AttributeManager : MonoBehaviour
 
     private const int POWER_MAX = 400;
     private const int PRESENCE_MAX = 100;
-    private const int PRESENCE_DANGER_THRESHOLD = 75;
+    private const int PRESENCE_DANGER_THRESHOLD = 70;
     private const int THREAT_MAX = 100;
-    private const int THREAT_DANGER_THRESHOLD = 75;
+    private const int THREAT_DANGER_THRESHOLD = 70;
 
     public static AttributeManager Instance { get; private set; }
 
     public static EventHandler<float> OnNewPowerValue;
     public static EventHandler<float> OnNewPresenceValue;
     public static EventHandler<float> OnNewThreatValue;
+
+    public static EventHandler<bool> OnToggleDanger;
 
     private void Awake()
     {
@@ -34,6 +37,13 @@ public class AttributeManager : MonoBehaviour
 
     private void Start()
     {
+        StartCoroutine(DelayedStart());
+    }
+
+    private IEnumerator DelayedStart()
+    {
+        yield return null;
+
         SetPower(SaveManager.Instance.GetPower());
         SetPresence(SaveManager.Instance.GetPresence());
         SetThreat(SaveManager.Instance.GetThreat());
@@ -74,6 +84,18 @@ public class AttributeManager : MonoBehaviour
         OnNewThreatValue?.Invoke(this, (float)threatValue / THREAT_MAX);
     }
 
+    private void EvaluateDanger()
+    {
+        if (EvaluateAttributeFailConditions())
+        {
+            OnToggleDanger?.Invoke(this, true);
+        }
+        else
+        {
+            OnToggleDanger?.Invoke(this, false);
+        }
+    }
+
     public void UpdatePowerValue(int amountChange)
     {
         SetPower(powerValue + amountChange);
@@ -86,6 +108,8 @@ public class AttributeManager : MonoBehaviour
         SetPresence(presenceValue + amountChange);
 
         SaveManager.Instance.SetPresence(presenceValue);
+
+        EvaluateDanger();
     }
 
     public void UpdateThreatValue(int amountChange)
@@ -93,5 +117,7 @@ public class AttributeManager : MonoBehaviour
         SetThreat(threatValue + amountChange);
 
         SaveManager.Instance.SetThreat(threatValue);
+
+        EvaluateDanger();
     }
 }

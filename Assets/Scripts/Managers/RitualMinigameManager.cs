@@ -104,7 +104,7 @@ public class RitualMinigameManager : MonoBehaviour
 
         redFlashFader.ToggleFade(false);
 
-        resultsUI.ToggleFader(true);
+        resultsUI.ToggleFader(true, activeRitual.apocalypticRitual);
 
         yield return new WaitForSeconds(minigameEndDelay);
 
@@ -113,7 +113,7 @@ public class RitualMinigameManager : MonoBehaviour
 
     private void FinishMinigame(float ritualEffectiveness)
     {
-        resultsUI.ToggleFader(false);
+        resultsUI.ToggleFader(false, fader);
         fader.ToggleFade(false);
         fader.ToggleBlockRaycasts(false);
 

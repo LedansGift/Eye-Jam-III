@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Click Interact
   m_EditorClassIdentifier: Assembly-CSharp::SFXObject
   sfxClip: {fileID: 8300000, guid: 50f31885c03316a4289e06052759ce4d, type: 3}
-  volume: 0.4
+  volume: 0.65
   pitch: 1.25

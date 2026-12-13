@@ -33,9 +33,9 @@ public class EnthrallMinigameSpawner : MonoBehaviour
         targetIndex = Random.Range(0, availableTargets.Length);
     }
 
-    public void TargetEnthralled()
+    public void TargetEnthralled(bool hostileTarget)
     {
-        minigameManager.EnthrallTarget();
+        minigameManager.EnthrallTarget(hostileTarget);
     }
 
     private void SpawnTarget()

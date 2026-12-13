@@ -475,14 +475,38 @@ PrefabInstance:
       propertyPath: tutorialPopup
       value: 
       objectReference: {fileID: 4105968}
+    - target: {fileID: 2267889400738377202, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2496846799250203884, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2702427267242129510, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3370262203259592447, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3584865146314981925, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: requiredConversations
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3584865146314981925, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
       propertyPath: availableConversations.Array.size
-      value: 0
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3584865146314981925, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
       propertyPath: 'availableConversations.Array.data[0]'
       value: 
       objectReference: {fileID: 11400000, guid: 10c8cc00573d72f498c880b8d47082ac, type: 2}
+    - target: {fileID: 3584865146314981925, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: 'availableConversations.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 98cc88b042fa7b94e9ded67c766c4334, type: 2}
     - target: {fileID: 8217716026045418036, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -523,10 +547,44 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8284350755397153774, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2240562696742968997, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 6575257075686898811, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 7483970178108358125, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 6710809824619549880, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 2490620596420421450, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 4344282496877761398, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 4603449743718754091, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 6579082819838103517, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 3948748549111735671, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 4818118161525586542, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: e3defa6dfeeb3704bb26ca8ad6890aa1, type: 3}
 --- !u!1001 &990595930
 PrefabInstance:

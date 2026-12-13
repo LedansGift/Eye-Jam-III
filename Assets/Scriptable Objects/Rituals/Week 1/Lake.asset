@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RitualSO
   ritualName: Lake of Blood
   ritualDescription: Transmute a nearby lake into pure blood, providing a source
-    of power for your master upon their awakening.
+    of power for your Mistress upon her awakening.
   bloodCost: 40
   powerAdjust: 50
   presenceAdjust: 25
